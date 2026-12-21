@@ -1,0 +1,23 @@
+# Unity-generated and build output
+Library/
+Temp/
+Obj/
+Logs/
+Builds/
+UserSettings/
+.vscode/
+*.csproj
+*.sln
+*.meta
+
+# Binary assets and native plugins
+*.bytes
+*.dll
+*.aar
+*.so
+*.apk
+
+# MediaPipe's generated protobuf messages (thousands of generated types, no logic)
+Packages/com.github.homuler.mediapipe/Runtime/Scripts/Protobuf/
+# ...and its P/Invoke declarations (thousands of extern stubs that would dominate the graph's hubs)
+Packages/com.github.homuler.mediapipe/Runtime/Scripts/PInvoke/

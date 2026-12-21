@@ -1,0 +1,13 @@
+{
+  "name": "com.github.homuler.mediapipe",
+  "version": "0.16.3",
+  "displayName": "MediaPipe Unity Plugin (stripped: Android arm64 + Windows editor)",
+  "description": "MediaPipe Unity Plugin runtime only. Samples, tests, bundled models and non-Android native libraries removed for HandHunt.",
+  "unity": "2021.3",
+  "author": { "name": "homuler" },
+  "documentationUrl": "https://github.com/homuler/MediaPipeUnityPlugin/wiki",
+  "dependencies": {
+    "com.unity.ugui": "1.0.0"
+  },
+  "license": "MIT"
+}

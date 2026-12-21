@@ -1,0 +1,3340 @@
+{
+  ".claude/settings.json": {
+    "mtime": 1793872113.4821773,
+    "seen": 1793872129.3667147,
+    "ast_hash": "3ac995fbf93552a991ecab9b63f776aa",
+    "semantic_hash": "3ac995fbf93552a991ecab9b63f776aa",
+    "ast_empty": true
+  },
+  ".mcp.json": {
+    "mtime": 1793872102.750187,
+    "seen": 1793872129.3667214,
+    "ast_hash": "6c2637c6431861b8a6e130b230277213",
+    "semantic_hash": "6c2637c6431861b8a6e130b230277213"
+  },
+  "Assets/HandHunt/Editor/ModelBench.cs": {
+    "mtime": 1793882529.6665778,
+    "seen": 1793889002.9622393,
+    "ast_hash": "26af12a74c6b027c5255d3b9c0c30b69",
+    "semantic_hash": ""
+  },
+  "Assets/HandHunt/Editor/PipelineCheck.cs": {
+    "mtime": 1793834090.1333501,
+    "seen": 1793872129.3671966,
+    "ast_hash": "78c2dfd66e3abced7ceddb3a0b57f999",
+    "semantic_hash": "78c2dfd66e3abced7ceddb3a0b57f999"
+  },
+  "Assets/HandHunt/Editor/ProjectSetup.cs": {
+    "mtime": 1793958797.8170986,
+    "seen": 1793959357.0188143,
+    "ast_hash": "da36d4742f236d24d05b98bda189c462",
+    "semantic_hash": ""
+  },
+  "Assets/HandHunt/Scripts/App.cs": {
+    "mtime": 1793958815.9922101,
+    "seen": 1793959357.018817,
+    "ast_hash": "3df1751577598103556639e2a39ddfca",
+    "semantic_hash": ""
+  },
+  "Assets/HandHunt/Scripts/Art/Art.cs": {
+    "mtime": 1793836806.6934774,
+    "seen": 1793872129.367622,
+    "ast_hash": "c705d00fdcde67d02f7fd1a4cf2ff2c7",
+    "semantic_hash": "c705d00fdcde67d02f7fd1a4cf2ff2c7"
+  },
+  "Assets/HandHunt/Scripts/Game/Bird.cs": {
+    "mtime": 1793835406.3639944,
+    "seen": 1793872129.3677738,
+    "ast_hash": "13a26e3b0cf4e4b873d2a0145c1c2625",
+    "semantic_hash": "13a26e3b0cf4e4b873d2a0145c1c2625"
+  },
+  "Assets/HandHunt/Scripts/Game/BirdGame.cs": {
+    "mtime": 1793836790.294228,
+    "seen": 1793872129.3679452,
+    "ast_hash": "e5d2e8a7c667932be6ebf89510faa3c9",
+    "semantic_hash": "e5d2e8a7c667932be6ebf89510faa3c9"
+  },
+  "Assets/HandHunt/Scripts/Game/FingerSequence.cs": {
+    "mtime": 1793836790.294228,
+    "seen": 1793872129.3681314,
+    "ast_hash": "5d65b942d485d94c623ac13d3be33e1e",
+    "semantic_hash": "5d65b942d485d94c623ac13d3be33e1e"
+  },
+  "Assets/HandHunt/Scripts/Tracking/HandInput.cs": {
+    "mtime": 1793960803.7302625,
+    "seen": 1793960947.5266607,
+    "ast_hash": "2c37e4ae17b7becb4bbb7703b0c0691f",
+    "semantic_hash": ""
+  },
+  "Assets/HandHunt/Scripts/Tracking/HandPose.cs": {
+    "mtime": 1793833410.479548,
+    "seen": 1793872129.3684726,
+    "ast_hash": "32cbbe5b95b35dd8364c97cd503f4870",
+    "semantic_hash": "32cbbe5b95b35dd8364c97cd503f4870"
+  },
+  "Assets/HandHunt/Scripts/Tracking/HandTracker.cs": {
+    "mtime": 1793960811.1457927,
+    "seen": 1793960947.5266647,
+    "ast_hash": "e10d1ce561136aee963a6c2965f77224",
+    "semantic_hash": ""
+  },
+  "Assets/HandHunt/Scripts/Tracking/OneEuroFilter.cs": {
+    "mtime": 1793835508.4122498,
+    "seen": 1793872129.3686957,
+    "ast_hash": "7c1f9ea39274d660f0814320f0aead91",
+    "semantic_hash": "7c1f9ea39274d660f0814320f0aead91"
+  },
+  "Assets/HandHunt/Scripts/UI/Ui.cs": {
+    "mtime": 1793833564.649083,
+    "seen": 1793872129.3688068,
+    "ast_hash": "d97d1283542985b141b652ee43cc3406",
+    "semantic_hash": "d97d1283542985b141b652ee43cc3406"
+  },
+  "Assets/Plugins/Android/baseProjectTemplate.gradle": {
+    "mtime": 1793833121.462311,
+    "seen": 1793872129.3689191,
+    "ast_hash": "b878b20a5057c387bb84a6c4a79d15d8",
+    "semantic_hash": "b878b20a5057c387bb84a6c4a79d15d8"
+  },
+  "Assets/Plugins/Android/launcherTemplate.gradle": {
+    "mtime": 1793833121.4721196,
+    "seen": 1793872129.3690314,
+    "ast_hash": "29e0f22b4aa69d2a57844c29736bef38",
+    "semantic_hash": "29e0f22b4aa69d2a57844c29736bef38"
+  },
+  "Assets/Plugins/Android/mainTemplate.gradle": {
+    "mtime": 1793833121.4819624,
+    "seen": 1793872129.3691463,
+    "ast_hash": "ead69a5b1afab37451f3d73bde2b1b59",
+    "semantic_hash": "ead69a5b1afab37451f3d73bde2b1b59"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/AssemblyInfo.cs": {
+    "mtime": 1793833121.204393,
+    "seen": 1793872129.3693056,
+    "ast_hash": "f7338d65795c2a338c4ff1a3e83b9cf5",
+    "semantic_hash": "f7338d65795c2a338c4ff1a3e83b9cf5"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Core/BadStatusException.cs": {
+    "mtime": 1793833120.2772706,
+    "seen": 1793872129.36948,
+    "ast_hash": "eefa830c9e66b379953115b3097f3a47",
+    "semantic_hash": "eefa830c9e66b379953115b3097f3a47"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Core/DisposableObject.cs": {
+    "mtime": 1793833120.2801535,
+    "seen": 1793872129.3696406,
+    "ast_hash": "fdd21de6c9f76de7a25389184b51080c",
+    "semantic_hash": "fdd21de6c9f76de7a25389184b51080c"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Core/InternalException.cs": {
+    "mtime": 1793833120.2819755,
+    "seen": 1793872129.3698044,
+    "ast_hash": "603f27a74b1c04c6541000467d694d61",
+    "semantic_hash": "603f27a74b1c04c6541000467d694d61"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Core/MediaPipeException.cs": {
+    "mtime": 1793833120.284422,
+    "seen": 1793872129.3699946,
+    "ast_hash": "4146aca640fb015a61ee6dca6c4dac56",
+    "semantic_hash": "4146aca640fb015a61ee6dca6c4dac56"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Core/MediaPipePluginException.cs": {
+    "mtime": 1793833120.284914,
+    "seen": 1793872129.3701794,
+    "ast_hash": "c6b7615cb9b4dddb8f5a714853c1896a",
+    "semantic_hash": "c6b7615cb9b4dddb8f5a714853c1896a"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Core/MpResourceHandle.cs": {
+    "mtime": 1793833120.287011,
+    "seen": 1793872129.3703737,
+    "ast_hash": "78ee351f8b94e841207402fa480f5d64",
+    "semantic_hash": "78ee351f8b94e841207402fa480f5d64"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Core/SharedPtrHandle.cs": {
+    "mtime": 1793833120.293131,
+    "seen": 1793872129.3705685,
+    "ast_hash": "9c2af144af8f9ef046e1d3e8faf13353",
+    "semantic_hash": "9c2af144af8f9ef046e1d3e8faf13353"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Core/UniquePtrHandle.cs": {
+    "mtime": 1793833120.2957087,
+    "seen": 1793872129.370785,
+    "ast_hash": "08c3a689e82edb4b6f2c60e973df18d0",
+    "semantic_hash": "08c3a689e82edb4b6f2c60e973df18d0"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Extension/ImageFormatExtension.cs": {
+    "mtime": 1793833120.2985644,
+    "seen": 1793872129.370969,
+    "ast_hash": "467612bf599d96f79d4e5d8150330497",
+    "semantic_hash": "467612bf599d96f79d4e5d8150330497"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Extension/ListExtension.cs": {
+    "mtime": 1793833120.3015862,
+    "seen": 1793872129.3711534,
+    "ast_hash": "ce7a63b565bd78835214c6c1d4d276df",
+    "semantic_hash": "ce7a63b565bd78835214c6c1d4d276df"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Extension/ProtoMessageClearExtension.cs": {
+    "mtime": 1793833120.303833,
+    "seen": 1793872129.3713155,
+    "ast_hash": "69591008d3688dba5c757166a41516c7",
+    "semantic_hash": "69591008d3688dba5c757166a41516c7"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Extension/TaskExtension.cs": {
+    "mtime": 1793833120.3055773,
+    "seen": 1793872129.3715081,
+    "ast_hash": "b1b7586a4adfb6c3065f6995cccb7790",
+    "semantic_hash": "b1b7586a4adfb6c3065f6995cccb7790"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/External/Glog.cs": {
+    "mtime": 1793833120.3081074,
+    "seen": 1793872129.3716943,
+    "ast_hash": "5c00bd5bc96c1631dfa34218c74fb903",
+    "semantic_hash": "5c00bd5bc96c1631dfa34218c74fb903"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/External/Protobuf.cs": {
+    "mtime": 1793833120.310311,
+    "seen": 1793872129.3718727,
+    "ast_hash": "d27e533f1d9c07ddbb088f29404e63f8",
+    "semantic_hash": "d27e533f1d9c07ddbb088f29404e63f8"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/External/SerializedProto.cs": {
+    "mtime": 1793833120.3166747,
+    "seen": 1793872129.372046,
+    "ast_hash": "453ff661b4697a08b4605453278e6666",
+    "semantic_hash": "453ff661b4697a08b4605453278e6666"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/External/SerializedProtoVector.cs": {
+    "mtime": 1793833120.318487,
+    "seen": 1793872129.372229,
+    "ast_hash": "9f6e277aa3b64f2061963a90ceb5ccfc",
+    "semantic_hash": "9f6e277aa3b64f2061963a90ceb5ccfc"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/External/StdString.cs": {
+    "mtime": 1793833120.3204937,
+    "seen": 1793872129.3724084,
+    "ast_hash": "b558075a13625b73f3776c33c45a29b9",
+    "semantic_hash": "b558075a13625b73f3776c33c45a29b9"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/CalculatorGraph.cs": {
+    "mtime": 1793833120.3432302,
+    "seen": 1793872129.3725855,
+    "ast_hash": "0b5728c8d4c1f70e3fd421f01f9279dd",
+    "semantic_hash": "0b5728c8d4c1f70e3fd421f01f9279dd"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/CalculatorGraphConfigExtension.cs": {
+    "mtime": 1793833120.3485093,
+    "seen": 1793872129.372815,
+    "ast_hash": "5cccf7db425517e32516d0993fb45652",
+    "semantic_hash": "5cccf7db425517e32516d0993fb45652"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/Formats/Image.cs": {
+    "mtime": 1793833120.325497,
+    "seen": 1793872129.372987,
+    "ast_hash": "027637324f2092fc0facd25af13e2d50",
+    "semantic_hash": "027637324f2092fc0facd25af13e2d50"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/Formats/ImageFrame.cs": {
+    "mtime": 1793833120.3268952,
+    "seen": 1793872129.3731596,
+    "ast_hash": "05cdd028603537d441d48f53648c7ee7",
+    "semantic_hash": "05cdd028603537d441d48f53648c7ee7"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/Formats/Matrix.cs": {
+    "mtime": 1793833120.330526,
+    "seen": 1793872129.3733325,
+    "ast_hash": "f5c465465e073737b89b3a22ab3fe1d8",
+    "semantic_hash": "f5c465465e073737b89b3a22ab3fe1d8"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/OutputStreamPoller.cs": {
+    "mtime": 1793833120.3514884,
+    "seen": 1793872129.373481,
+    "ast_hash": "8eda64e6ffb22721ec141f975fb83460",
+    "semantic_hash": "8eda64e6ffb22721ec141f975fb83460"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/Packet.cs": {
+    "mtime": 1793833120.352136,
+    "seen": 1793872129.3737774,
+    "ast_hash": "f502cc4ae108ba46fcdf564d79e3bc80",
+    "semantic_hash": "f502cc4ae108ba46fcdf564d79e3bc80"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/PacketGetterExtension.cs": {
+    "mtime": 1793833120.357841,
+    "seen": 1793872129.3739433,
+    "ast_hash": "47bc27c1580cf6552745607122b8a5cb",
+    "semantic_hash": "47bc27c1580cf6552745607122b8a5cb"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/PacketValidatorExtension.cs": {
+    "mtime": 1793833120.3598485,
+    "seen": 1793872129.3741095,
+    "ast_hash": "6931a327498e340fc1e6bb5964f8364c",
+    "semantic_hash": "6931a327498e340fc1e6bb5964f8364c"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/Packet/PacketMap.cs": {
+    "mtime": 1793833120.3331957,
+    "seen": 1793872129.3742876,
+    "ast_hash": "e8c0696586af950f681b4722dd38b4d5",
+    "semantic_hash": "e8c0696586af950f681b4722dd38b4d5"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/Port/Status.cs": {
+    "mtime": 1793833120.3367834,
+    "seen": 1793872129.3744273,
+    "ast_hash": "81a3e9fa685fb5efa2ed56b72b5bc7ca",
+    "semantic_hash": "81a3e9fa685fb5efa2ed56b72b5bc7ca"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/Timestamp.cs": {
+    "mtime": 1793833120.3618486,
+    "seen": 1793872129.3745837,
+    "ast_hash": "0ac08cf049224a890fa9d93059ea0780",
+    "semantic_hash": "0ac08cf049224a890fa9d93059ea0780"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/Tool/NameUtil.cs": {
+    "mtime": 1793833120.34096,
+    "seen": 1793872129.3747396,
+    "ast_hash": "7a1d556bacdaa54a60d4d25e880bc1ba",
+    "semantic_hash": "7a1d556bacdaa54a60d4d25e880bc1ba"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/Tool/ValidateName.cs": {
+    "mtime": 1793833120.3432302,
+    "seen": 1793872129.3748872,
+    "ast_hash": "b1e59c4f9d6b486ae90194e6440c56d2",
+    "semantic_hash": "b1e59c4f9d6b486ae90194e6440c56d2"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Framework/ValidatedGraphConfig.cs": {
+    "mtime": 1793833120.3644602,
+    "seen": 1793872129.3750448,
+    "ast_hash": "754ce22b1bb66f66673a1c1a9f0a45d1",
+    "semantic_hash": "754ce22b1bb66f66673a1c1a9f0a45d1"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Gpu/Egl.cs": {
+    "mtime": 1793833120.3762562,
+    "seen": 1793872129.3752143,
+    "ast_hash": "7fc6a4a3049d58e788f6767d019a9a82",
+    "semantic_hash": "7fc6a4a3049d58e788f6767d019a9a82"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Gpu/Gl.cs": {
+    "mtime": 1793833120.3788884,
+    "seen": 1793872129.3753664,
+    "ast_hash": "e1ccbcb0c2de413977a7e7bf842a8e95",
+    "semantic_hash": "e1ccbcb0c2de413977a7e7bf842a8e95"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Gpu/GlCalculatorHelper.cs": {
+    "mtime": 1793833120.3816955,
+    "seen": 1793872129.3755255,
+    "ast_hash": "f7abae39e32fbafbca7add6ce3ee8d68",
+    "semantic_hash": "f7abae39e32fbafbca7add6ce3ee8d68"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Gpu/GlContext.cs": {
+    "mtime": 1793833120.3836987,
+    "seen": 1793872129.375683,
+    "ast_hash": "c14c7b579ff4b9acb2bbba23169c74b8",
+    "semantic_hash": "c14c7b579ff4b9acb2bbba23169c74b8"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Gpu/GlSyncPoint.cs": {
+    "mtime": 1793833120.3858695,
+    "seen": 1793872129.3757877,
+    "ast_hash": "4ca8506f999a76e9d3adb71363f3b705",
+    "semantic_hash": "4ca8506f999a76e9d3adb71363f3b705"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Gpu/GlTexture.cs": {
+    "mtime": 1793833120.3858695,
+    "seen": 1793872129.3758917,
+    "ast_hash": "98ca789b4ffd67fc438a5e64bd2a6b76",
+    "semantic_hash": "98ca789b4ffd67fc438a5e64bd2a6b76"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Gpu/GlTextureBuffer.cs": {
+    "mtime": 1793833120.3897414,
+    "seen": 1793872129.376,
+    "ast_hash": "98fb6d9c78cbb8cfa70efd0df5fb60b0",
+    "semantic_hash": "98fb6d9c78cbb8cfa70efd0df5fb60b0"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Gpu/GlTextureInfo.cs": {
+    "mtime": 1793833120.3932528,
+    "seen": 1793872129.3761053,
+    "ast_hash": "4dcd08a707eed511029c23f051b8ab4d",
+    "semantic_hash": "4dcd08a707eed511029c23f051b8ab4d"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Gpu/GlVersion.cs": {
+    "mtime": 1793833120.392356,
+    "seen": 1793872129.3762066,
+    "ast_hash": "d072b08594b8e0d88f832122c1596d51",
+    "semantic_hash": "d072b08594b8e0d88f832122c1596d51"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Gpu/GpuBuffer.cs": {
+    "mtime": 1793833120.3958712,
+    "seen": 1793872129.3763075,
+    "ast_hash": "a1299f5ab26421cd38e8000fb85dc214",
+    "semantic_hash": "a1299f5ab26421cd38e8000fb85dc214"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Gpu/GpuBufferFormat.cs": {
+    "mtime": 1793833120.37386,
+    "seen": 1793872129.3764086,
+    "ast_hash": "338aa4badafd67cef615ad1a19f940ca",
+    "semantic_hash": "338aa4badafd67cef615ad1a19f940ca"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Gpu/GpuResources.cs": {
+    "mtime": 1793833120.3758042,
+    "seen": 1793872129.3765094,
+    "ast_hash": "bda2df71f1da2e4e5e276986ebbf6e07",
+    "semantic_hash": "bda2df71f1da2e4e5e276986ebbf6e07"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Logger.cs": {
+    "mtime": 1793833121.2015183,
+    "seen": 1793872129.376612,
+    "ast_hash": "d4d177f89ff15d9e720adde0764324b7",
+    "semantic_hash": "d4d177f89ff15d9e720adde0764324b7"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Marshal/ImageArray.cs": {
+    "mtime": 1793833120.399614,
+    "seen": 1793872129.3767147,
+    "ast_hash": "f1cb23f66bb377a0fc3c6f5d71167c84",
+    "semantic_hash": "f1cb23f66bb377a0fc3c6f5d71167c84"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Marshal/NativeCategory.cs": {
+    "mtime": 1793833120.401594,
+    "seen": 1793872129.3768222,
+    "ast_hash": "3e3ac9e9293885639192f0fe4e69efc2",
+    "semantic_hash": "3e3ac9e9293885639192f0fe4e69efc2"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Marshal/NativeClassificationResult.cs": {
+    "mtime": 1793833120.402709,
+    "seen": 1793872129.3769245,
+    "ast_hash": "99b97cf75042bd6e4c08581fe769730b",
+    "semantic_hash": "99b97cf75042bd6e4c08581fe769730b"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Marshal/NativeDetectionResult.cs": {
+    "mtime": 1793833120.40526,
+    "seen": 1793872129.3770313,
+    "ast_hash": "895bef5c466eae29975d22e185be761e",
+    "semantic_hash": "895bef5c466eae29975d22e185be761e"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Marshal/NativeKeypoint.cs": {
+    "mtime": 1793833120.4073505,
+    "seen": 1793872129.3771348,
+    "ast_hash": "96490d503e950828d88b88c3d0c45168",
+    "semantic_hash": "96490d503e950828d88b88c3d0c45168"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Marshal/NativeLandmark.cs": {
+    "mtime": 1793833120.4093418,
+    "seen": 1793872129.3772411,
+    "ast_hash": "4c027939788f64f9b744dc9ed65d76ab",
+    "semantic_hash": "4c027939788f64f9b744dc9ed65d76ab"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Marshal/NativeMatrix.cs": {
+    "mtime": 1793833120.4102094,
+    "seen": 1793872129.377343,
+    "ast_hash": "f973b216bc63b3162c73a0681b31cba6",
+    "semantic_hash": "f973b216bc63b3162c73a0681b31cba6"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Marshal/NativeRect.cs": {
+    "mtime": 1793833120.413781,
+    "seen": 1793872129.3774555,
+    "ast_hash": "63ff726146082521d2c32e73f60da8f6",
+    "semantic_hash": "63ff726146082521d2c32e73f60da8f6"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Marshal/StructArray.cs": {
+    "mtime": 1793833120.4165416,
+    "seen": 1793872129.377557,
+    "ast_hash": "624e43ec9149b267c83a56edcff47682",
+    "semantic_hash": "624e43ec9149b267c83a56edcff47682"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Audio/AudioClassifier/AudioClassifier.cs": {
+    "mtime": 1793833120.949474,
+    "seen": 1793872129.384338,
+    "ast_hash": "79e293b2e50e0b9a967dd1c56a917d03",
+    "semantic_hash": "79e293b2e50e0b9a967dd1c56a917d03"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Audio/AudioClassifier/AudioClassifierOptions.cs": {
+    "mtime": 1793833120.947467,
+    "seen": 1793872129.3844895,
+    "ast_hash": "7b7be28027c62012d4a9c9af777ba60e",
+    "semantic_hash": "7b7be28027c62012d4a9c9af777ba60e"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Audio/Core/BaseAudioTaskApi.cs": {
+    "mtime": 1793833120.9534404,
+    "seen": 1793872129.3846097,
+    "ast_hash": "2d1a41c8bf27a37a4ddbd469601f6027",
+    "semantic_hash": "2d1a41c8bf27a37a4ddbd469601f6027"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Audio/Core/RunningMode.cs": {
+    "mtime": 1793833120.949474,
+    "seen": 1793872129.3848379,
+    "ast_hash": "d3310a8e2efcf73b1fa43f587f482cea",
+    "semantic_hash": "d3310a8e2efcf73b1fa43f587f482cea"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Components/Containers/Category.cs": {
+    "mtime": 1793833120.9595003,
+    "seen": 1793872129.3850884,
+    "ast_hash": "2eb3a0bd348d40e37ef41125a31022c5",
+    "semantic_hash": "2eb3a0bd348d40e37ef41125a31022c5"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Components/Containers/ClassificationResult.cs": {
+    "mtime": 1793833120.9695585,
+    "seen": 1793872129.3852863,
+    "ast_hash": "66d2cd47eca3003ec624060670e963cf",
+    "semantic_hash": "66d2cd47eca3003ec624060670e963cf"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Components/Containers/DetectionResult.cs": {
+    "mtime": 1793833120.9695585,
+    "seen": 1793872129.3854692,
+    "ast_hash": "6e9ebdfbb099a5050803906a0e659053",
+    "semantic_hash": "6e9ebdfbb099a5050803906a0e659053"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Components/Containers/Keypoint.cs": {
+    "mtime": 1793833120.9715803,
+    "seen": 1793872129.3856392,
+    "ast_hash": "5422a1d806ab0e50cc5f30dd40203e95",
+    "semantic_hash": "5422a1d806ab0e50cc5f30dd40203e95"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Components/Containers/Landmark.cs": {
+    "mtime": 1793833120.9629965,
+    "seen": 1793872129.3858025,
+    "ast_hash": "d3c159f0940277e6476b2be9f3464d24",
+    "semantic_hash": "d3c159f0940277e6476b2be9f3464d24"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Components/Containers/ListExtension.cs": {
+    "mtime": 1793833120.9657173,
+    "seen": 1793872129.385973,
+    "ast_hash": "146f89672bcc97db3e682c10e76c2c1d",
+    "semantic_hash": "146f89672bcc97db3e682c10e76c2c1d"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Components/Containers/NativeArrayExtension.cs": {
+    "mtime": 1793833120.9657173,
+    "seen": 1793872129.386094,
+    "ast_hash": "e4168cd1723e8b3fd0e280c2d36c260e",
+    "semantic_hash": "e4168cd1723e8b3fd0e280c2d36c260e"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Components/Containers/PacketExtension.cs": {
+    "mtime": 1793833120.9657173,
+    "seen": 1793872129.3862033,
+    "ast_hash": "04d61383cb28ba6db99b7df8a3c0e4c8",
+    "semantic_hash": "04d61383cb28ba6db99b7df8a3c0e4c8"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Components/Containers/Rect.cs": {
+    "mtime": 1793833120.9756296,
+    "seen": 1793872129.3863125,
+    "ast_hash": "5706f3c697c9c08179ab0557ddfc7754",
+    "semantic_hash": "5706f3c697c9c08179ab0557ddfc7754"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Components/Containers/Util.cs": {
+    "mtime": 1793833120.9746096,
+    "seen": 1793872129.3864288,
+    "ast_hash": "da0fc35f0b42e075def5cf7dac8d5553",
+    "semantic_hash": "da0fc35f0b42e075def5cf7dac8d5553"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Components/Processors/ClassifierOptions.cs": {
+    "mtime": 1793833120.982681,
+    "seen": 1793872129.3865385,
+    "ast_hash": "d0cf2fcefac3b0eca950844df080d798",
+    "semantic_hash": "d0cf2fcefac3b0eca950844df080d798"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Core/BaseOptions.cs": {
+    "mtime": 1793897741.7799206,
+    "seen": 1793898798.9080338,
+    "ast_hash": "d3b00b91cb0513a71b60a125f7249f1f",
+    "semantic_hash": ""
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Core/PacketsCallbackTable.cs": {
+    "mtime": 1793833120.9857159,
+    "seen": 1793872129.3867621,
+    "ast_hash": "5d1e4f65275817bffa805df9fce74cba",
+    "semantic_hash": "5d1e4f65275817bffa805df9fce74cba"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Core/TaskInfo.cs": {
+    "mtime": 1793833120.9905424,
+    "seen": 1793872129.3868728,
+    "ast_hash": "290bede7b707e4c44416dd3e1e2486fe",
+    "semantic_hash": "290bede7b707e4c44416dd3e1e2486fe"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Core/TaskOptions.cs": {
+    "mtime": 1793833120.9905424,
+    "seen": 1793872129.3869827,
+    "ast_hash": "43bbfb40c3f6610763d00c582cac556e",
+    "semantic_hash": "43bbfb40c3f6610763d00c582cac556e"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Core/TaskRunner.cs": {
+    "mtime": 1793833120.9857159,
+    "seen": 1793872129.3871126,
+    "ast_hash": "a70ac445ce06f55377348128f7621995",
+    "semantic_hash": "a70ac445ce06f55377348128f7621995"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/Core/BaseVisionTaskApi.cs": {
+    "mtime": 1793833120.9976087,
+    "seen": 1793872129.3872225,
+    "ast_hash": "0f13de81cb333712e436460801f74c93",
+    "semantic_hash": "0f13de81cb333712e436460801f74c93"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/Core/ImageProcessingOptions.cs": {
+    "mtime": 1793833120.9981155,
+    "seen": 1793872129.3873653,
+    "ast_hash": "e3dfec76f08b9cfffed4a4d8e078432d",
+    "semantic_hash": "e3dfec76f08b9cfffed4a4d8e078432d"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/Core/RunningMode.cs": {
+    "mtime": 1793833120.9981155,
+    "seen": 1793872129.3875096,
+    "ast_hash": "68e70100e72a43a5b1295c2566576396",
+    "semantic_hash": "68e70100e72a43a5b1295c2566576396"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/FaceDetector/FaceDetector.cs": {
+    "mtime": 1793833121.0076983,
+    "seen": 1793872129.3877468,
+    "ast_hash": "23805d487fa3a8595e8b7813a2a89d2e",
+    "semantic_hash": "23805d487fa3a8595e8b7813a2a89d2e"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/FaceDetector/FaceDetectorOptions.cs": {
+    "mtime": 1793833121.0026574,
+    "seen": 1793872129.3880274,
+    "ast_hash": "fd4bf46d6171e56d1f74c80e195f243d",
+    "semantic_hash": "fd4bf46d6171e56d1f74c80e195f243d"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/FaceLandmarker/FaceLandmarker.cs": {
+    "mtime": 1793833121.0097136,
+    "seen": 1793872129.388265,
+    "ast_hash": "2530c711331d84f101e89bd1811d1f90",
+    "semantic_hash": "2530c711331d84f101e89bd1811d1f90"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/FaceLandmarker/FaceLandmarkerOptions.cs": {
+    "mtime": 1793833121.0122201,
+    "seen": 1793872129.3884711,
+    "ast_hash": "e319abaa0392b63ed9c1c15beb2c22b6",
+    "semantic_hash": "e319abaa0392b63ed9c1c15beb2c22b6"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/FaceLandmarker/FaceLandmarkerResult.cs": {
+    "mtime": 1793833121.0137386,
+    "seen": 1793872129.3886585,
+    "ast_hash": "a5cd3c72961bd0beca823f2a58b22a98",
+    "semantic_hash": "a5cd3c72961bd0beca823f2a58b22a98"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/GestureRecognizer/GestureRecognizer.cs": {
+    "mtime": 1793833121.0177772,
+    "seen": 1793872129.3888512,
+    "ast_hash": "d41bbe2b4025a19e83a815d0b1dfb2d3",
+    "semantic_hash": "d41bbe2b4025a19e83a815d0b1dfb2d3"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/GestureRecognizer/GestureRecognizerOptions.cs": {
+    "mtime": 1793833121.0192842,
+    "seen": 1793872129.38905,
+    "ast_hash": "dfbf4b497af469bbbb770230bf2b4f68",
+    "semantic_hash": "dfbf4b497af469bbbb770230bf2b4f68"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/GestureRecognizer/GestureRecognizerResult.cs": {
+    "mtime": 1793833121.0213056,
+    "seen": 1793872129.3892877,
+    "ast_hash": "b0d83a98eee4bce76fcbdebb4bb0392f",
+    "semantic_hash": "b0d83a98eee4bce76fcbdebb4bb0392f"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/HandLandmarker/HandLandmarker.cs": {
+    "mtime": 1793833121.028931,
+    "seen": 1793872129.3894908,
+    "ast_hash": "bebe26de10c504229c4a744286c3b8bb",
+    "semantic_hash": "bebe26de10c504229c4a744286c3b8bb"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/HandLandmarker/HandLandmarkerOptions.cs": {
+    "mtime": 1793833121.0279255,
+    "seen": 1793872129.3897097,
+    "ast_hash": "035775ad2757d75d921bcbc84ce07ad2",
+    "semantic_hash": "035775ad2757d75d921bcbc84ce07ad2"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/HandLandmarker/HandLandmarkerResult.cs": {
+    "mtime": 1793833121.0218112,
+    "seen": 1793872129.3899262,
+    "ast_hash": "f7391655dd8ea57579924f3205d6f922",
+    "semantic_hash": "f7391655dd8ea57579924f3205d6f922"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/HolisticLandmarker/HolisticLandmarker.cs": {
+    "mtime": 1793833121.029448,
+    "seen": 1793872129.3901641,
+    "ast_hash": "8155ff2492cbe5e3ba644e597df506ee",
+    "semantic_hash": "8155ff2492cbe5e3ba644e597df506ee"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/HolisticLandmarker/HolisticLandmarkerOptions.cs": {
+    "mtime": 1793833121.031464,
+    "seen": 1793872129.3903377,
+    "ast_hash": "6b9b18210d42d8d2fcb128ee8c2030ad",
+    "semantic_hash": "6b9b18210d42d8d2fcb128ee8c2030ad"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/HolisticLandmarker/HolisticLandmarkerResult.cs": {
+    "mtime": 1793833121.03352,
+    "seen": 1793872129.3905003,
+    "ast_hash": "18ec1c386e8c2c336a07707424ecff1d",
+    "semantic_hash": "18ec1c386e8c2c336a07707424ecff1d"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/ImageSegmenter/ImageSegmenter.cs": {
+    "mtime": 1793833121.038059,
+    "seen": 1793872129.3906462,
+    "ast_hash": "bf2484f8ad3448b3d1a63262ddb0375b",
+    "semantic_hash": "bf2484f8ad3448b3d1a63262ddb0375b"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/ImageSegmenter/ImageSegmenterOptions.cs": {
+    "mtime": 1793833121.0355363,
+    "seen": 1793872129.3907683,
+    "ast_hash": "c8c4243c645d2b8e3bf83a701b50f440",
+    "semantic_hash": "c8c4243c645d2b8e3bf83a701b50f440"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/ImageSegmenter/ImageSegmenterResult.cs": {
+    "mtime": 1793833121.0412009,
+    "seen": 1793872129.3908918,
+    "ast_hash": "695b9793647816b091b9858bed3f16a3",
+    "semantic_hash": "695b9793647816b091b9858bed3f16a3"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/ObjectDetector/ObjectDetector.cs": {
+    "mtime": 1793833121.0458105,
+    "seen": 1793872129.3910034,
+    "ast_hash": "1877e49aabfff2afaad37a4de33a2c23",
+    "semantic_hash": "1877e49aabfff2afaad37a4de33a2c23"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/ObjectDetector/ObjectDetectorOptions.cs": {
+    "mtime": 1793833121.0417767,
+    "seen": 1793872129.3911328,
+    "ast_hash": "d5a4ce30e575f688bd26144296e6710a",
+    "semantic_hash": "d5a4ce30e575f688bd26144296e6710a"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/PoseLandmarker/PoseLandmarker.cs": {
+    "mtime": 1793833121.0488334,
+    "seen": 1793872129.3913202,
+    "ast_hash": "2c4ad54573e0288752d66c8e5cf8c755",
+    "semantic_hash": "2c4ad54573e0288752d66c8e5cf8c755"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/PoseLandmarker/PoseLandmarkerOptions.cs": {
+    "mtime": 1793833121.0458105,
+    "seen": 1793872129.3914933,
+    "ast_hash": "40dfb7423744f902da807a47e8de840b",
+    "semantic_hash": "40dfb7423744f902da807a47e8de840b"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Tasks/Vision/PoseLandmarker/PoseLandmarkerResult.cs": {
+    "mtime": 1793833121.0508523,
+    "seen": 1793872129.3916776,
+    "ast_hash": "1b377eeeda66745cba6d9f894141762f",
+    "semantic_hash": "1b377eeeda66745cba6d9f894141762f"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/AnnotationController.cs": {
+    "mtime": 1793833121.1099467,
+    "seen": 1793872129.3918905,
+    "ast_hash": "a65e64ea7996ceb6db2950f55328b6bb",
+    "semantic_hash": "a65e64ea7996ceb6db2950f55328b6bb"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/Arrow.cs": {
+    "mtime": 1793833121.1099467,
+    "seen": 1793872129.3920727,
+    "ast_hash": "2659f8f1e515d3199e514ae67a829705",
+    "semantic_hash": "2659f8f1e515d3199e514ae67a829705"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/CircleAnnotation.cs": {
+    "mtime": 1793833121.1122534,
+    "seen": 1793872129.392246,
+    "ast_hash": "701a0f21215c553225dd91f98b88b1a9",
+    "semantic_hash": "701a0f21215c553225dd91f98b88b1a9"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/Connection.cs": {
+    "mtime": 1793833121.1554103,
+    "seen": 1793872129.3924403,
+    "ast_hash": "1636cac25d78198d9805f9442fbbd71c",
+    "semantic_hash": "1636cac25d78198d9805f9442fbbd71c"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/ConnectionAnnotation.cs": {
+    "mtime": 1793833121.0937822,
+    "seen": 1793872129.3926175,
+    "ast_hash": "881962d376a7edf74ec4555097111a59",
+    "semantic_hash": "881962d376a7edf74ec4555097111a59"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/ConnectionListAnnotation.cs": {
+    "mtime": 1793833121.0957994,
+    "seen": 1793872129.3928044,
+    "ast_hash": "485bd35ff974b928a1628c25e5b47a62",
+    "semantic_hash": "485bd35ff974b928a1628c25e5b47a62"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/DetectionAnnotation.cs": {
+    "mtime": 1793833121.1137602,
+    "seen": 1793872129.3929865,
+    "ast_hash": "defa7d203dc034cf3ae058e4f63fc339",
+    "semantic_hash": "defa7d203dc034cf3ae058e4f63fc339"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/DetectionAnnotationController.cs": {
+    "mtime": 1793833121.097819,
+    "seen": 1793872129.3931394,
+    "ast_hash": "4b182834196f07f94bb4f664ace76541",
+    "semantic_hash": "4b182834196f07f94bb4f664ace76541"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/DetectionListAnnotation.cs": {
+    "mtime": 1793833121.1219018,
+    "seen": 1793872129.393255,
+    "ast_hash": "7ce4006dce55b890b17e4ea57ceef0df",
+    "semantic_hash": "7ce4006dce55b890b17e4ea57ceef0df"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/DetectionListAnnotationController.cs": {
+    "mtime": 1793833121.0988367,
+    "seen": 1793872129.39337,
+    "ast_hash": "0d6160b97dee6bc7e143aec739a5198f",
+    "semantic_hash": "0d6160b97dee6bc7e143aec739a5198f"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/DetectionResultAnnotationController.cs": {
+    "mtime": 1793833121.1513767,
+    "seen": 1793872129.393486,
+    "ast_hash": "4f61143082b501c41177a2b5c735eaff",
+    "semantic_hash": "4f61143082b501c41177a2b5c735eaff"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/FaceLandmarkListAnnotation.cs": {
+    "mtime": 1793833121.1234076,
+    "seen": 1793872129.3936026,
+    "ast_hash": "b1343b7d232f4d4e45e2e14be3c76ab0",
+    "semantic_hash": "b1343b7d232f4d4e45e2e14be3c76ab0"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/FaceLandmarkListAnnotationController.cs": {
+    "mtime": 1793833121.147828,
+    "seen": 1793872129.3937163,
+    "ast_hash": "02e1d47abd641e1d171c860c1b7d4b98",
+    "semantic_hash": "02e1d47abd641e1d171c860c1b7d4b98"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/FaceLandmarkListWithIrisAnnotation.cs": {
+    "mtime": 1793833121.1033802,
+    "seen": 1793872129.39383,
+    "ast_hash": "7c9533bf40e8a24c0e20240994befd11",
+    "semantic_hash": "7c9533bf40e8a24c0e20240994befd11"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/FaceLandmarkerResultAnnotationController.cs": {
+    "mtime": 1793833121.0654564,
+    "seen": 1793872129.3939536,
+    "ast_hash": "b8368f00ef18477cd541a989f0cb8381",
+    "semantic_hash": "b8368f00ef18477cd541a989f0cb8381"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/HandLandmarkListAnnotation.cs": {
+    "mtime": 1793833121.1157808,
+    "seen": 1793872129.3940692,
+    "ast_hash": "0e17be75ef04fff0f5b037898d80cada",
+    "semantic_hash": "0e17be75ef04fff0f5b037898d80cada"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/HandLandmarkerResultAnnotationController.cs": {
+    "mtime": 1793833121.1395411,
+    "seen": 1793872129.3941872,
+    "ast_hash": "206ba11d67f512c844650c23f25733dc",
+    "semantic_hash": "206ba11d67f512c844650c23f25733dc"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/HierarchicalAnnotation.cs": {
+    "mtime": 1793833121.1405501,
+    "seen": 1793872129.3943121,
+    "ast_hash": "be0095984509ff60d065fb3037677538",
+    "semantic_hash": "be0095984509ff60d065fb3037677538"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/HolisticLandmarkListAnnotation.cs": {
+    "mtime": 1793833121.1157808,
+    "seen": 1793872129.3944888,
+    "ast_hash": "a783660f801f2ef569a48537c9650026",
+    "semantic_hash": "a783660f801f2ef569a48537c9650026"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/HolisticLandmarkListAnnotationController.cs": {
+    "mtime": 1793833121.0736868,
+    "seen": 1793872129.3946023,
+    "ast_hash": "09e2a3caa8519bb1c54defff018fdc6e",
+    "semantic_hash": "09e2a3caa8519bb1c54defff018fdc6e"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/ImageSegmenterResultAnnotationController.cs": {
+    "mtime": 1793833121.0654564,
+    "seen": 1793872129.3947184,
+    "ast_hash": "386894a346d48412362737020df8f632",
+    "semantic_hash": "386894a346d48412362737020df8f632"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/IrisLandmarkListAnnotation.cs": {
+    "mtime": 1793833121.1177986,
+    "seen": 1793872129.3948321,
+    "ast_hash": "8e6703b205597393fd2f1d2d824df66f",
+    "semantic_hash": "8e6703b205597393fd2f1d2d824df66f"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/LabelAnnotation.cs": {
+    "mtime": 1793833121.0654564,
+    "seen": 1793872129.3949468,
+    "ast_hash": "871a153a06ebe7daa3e4edc8a680db02",
+    "semantic_hash": "871a153a06ebe7daa3e4edc8a680db02"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/LineAnnotation.cs": {
+    "mtime": 1793833121.075703,
+    "seen": 1793872129.3950586,
+    "ast_hash": "f7e1bcbaecc45911bdf320f63095b62e",
+    "semantic_hash": "f7e1bcbaecc45911bdf320f63095b62e"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/ListAnnotation.cs": {
+    "mtime": 1793833121.0654564,
+    "seen": 1793872129.3951716,
+    "ast_hash": "af560967cb3789fb83665074dfda2a97",
+    "semantic_hash": "af560967cb3789fb83665074dfda2a97"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/MaskAnnotation.cs": {
+    "mtime": 1793833121.1188033,
+    "seen": 1793872129.395282,
+    "ast_hash": "4e6d50a929333f875ab5a34fdfbaa1ad",
+    "semantic_hash": "4e6d50a929333f875ab5a34fdfbaa1ad"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/MaskAnnotationController.cs": {
+    "mtime": 1793833121.1054053,
+    "seen": 1793872129.3954425,
+    "ast_hash": "133739843e5c0ea97540af185b949f2a",
+    "semantic_hash": "133739843e5c0ea97540af185b949f2a"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/MaskOverlayAnnotation.cs": {
+    "mtime": 1793833121.1356287,
+    "seen": 1793872129.3956141,
+    "ast_hash": "c4e751daeb804c432fa5a7ac75ecb6ff",
+    "semantic_hash": "c4e751daeb804c432fa5a7ac75ecb6ff"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/MultiFaceLandmarkListAnnotation.cs": {
+    "mtime": 1793833121.1544018,
+    "seen": 1793872129.395759,
+    "ast_hash": "c1e1aed99201cdbf8afda1f8cdc3b74c",
+    "semantic_hash": "c1e1aed99201cdbf8afda1f8cdc3b74c"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/MultiFaceLandmarkListAnnotationController.cs": {
+    "mtime": 1793833121.1356287,
+    "seen": 1793872129.3958693,
+    "ast_hash": "c9d74176e700541781a35e4344e14a6c",
+    "semantic_hash": "c9d74176e700541781a35e4344e14a6c"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/MultiHandLandmarkListAnnotation.cs": {
+    "mtime": 1793833121.0689368,
+    "seen": 1793872129.3959858,
+    "ast_hash": "d1458cab90e80e97bda3ac61e1202fc0",
+    "semantic_hash": "d1458cab90e80e97bda3ac61e1202fc0"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/MultiHandLandmarkListAnnotationController.cs": {
+    "mtime": 1793833121.1425607,
+    "seen": 1793872129.3961174,
+    "ast_hash": "77ddc5bc2a6e2902e36769ec99046888",
+    "semantic_hash": "77ddc5bc2a6e2902e36769ec99046888"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/MultiPoseLandmarkListAnnotation.cs": {
+    "mtime": 1793833121.144035,
+    "seen": 1793872129.3962274,
+    "ast_hash": "33bd0a4f1f894bfc267e7ea25c069aa9",
+    "semantic_hash": "33bd0a4f1f894bfc267e7ea25c069aa9"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/MultiPoseLandmarkListWithMaskAnnotation.cs": {
+    "mtime": 1793833121.1493473,
+    "seen": 1793872129.3963346,
+    "ast_hash": "df33b0504e4563ab5f51e9c9d04db03c",
+    "semantic_hash": "df33b0504e4563ab5f51e9c9d04db03c"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/NormalizedLandmarkListAnnotationController.cs": {
+    "mtime": 1793833121.1315491,
+    "seen": 1793872129.3964474,
+    "ast_hash": "307ef3884cdaf53449878caaaa706373",
+    "semantic_hash": "307ef3884cdaf53449878caaaa706373"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/NormalizedRectAnnotationController.cs": {
+    "mtime": 1793833121.1336117,
+    "seen": 1793872129.3965852,
+    "ast_hash": "7293b1d1fc1704b85731c8321abb7c6a",
+    "semantic_hash": "7293b1d1fc1704b85731c8321abb7c6a"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/NormalizedRectListAnnotationController.cs": {
+    "mtime": 1793833121.078592,
+    "seen": 1793872129.3966935,
+    "ast_hash": "0c6937414ea2e2f9ae8bf62eb73a1d8b",
+    "semantic_hash": "0c6937414ea2e2f9ae8bf62eb73a1d8b"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/PointAnnotation.cs": {
+    "mtime": 1793833121.080107,
+    "seen": 1793872129.3968356,
+    "ast_hash": "85feeac9247e13db142fff6de893edf1",
+    "semantic_hash": "85feeac9247e13db142fff6de893edf1"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/PointListAnnotation.cs": {
+    "mtime": 1793833121.082125,
+    "seen": 1793872129.3969483,
+    "ast_hash": "36fcce2aabf259746358f3050f7cd730",
+    "semantic_hash": "36fcce2aabf259746358f3050f7cd730"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/PoseLandmarkListAnnotation.cs": {
+    "mtime": 1793833121.0836332,
+    "seen": 1793872129.3970623,
+    "ast_hash": "d3fbc9e7ba194353b0fcef6a2ae88b89",
+    "semantic_hash": "d3fbc9e7ba194353b0fcef6a2ae88b89"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/PoseLandmarkListAnnotationController.cs": {
+    "mtime": 1793833121.0856512,
+    "seen": 1793872129.3972092,
+    "ast_hash": "67fdd36fcce7517c89e0774da9a40b63",
+    "semantic_hash": "67fdd36fcce7517c89e0774da9a40b63"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/PoseLandmarkListWithMaskAnnotation.cs": {
+    "mtime": 1793833121.1099467,
+    "seen": 1793872129.3973327,
+    "ast_hash": "e96a250bc9a2666bd3c77eb6c182f371",
+    "semantic_hash": "e96a250bc9a2666bd3c77eb6c182f371"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/PoseLandmarkerResultAnnotationController.cs": {
+    "mtime": 1793833121.082125,
+    "seen": 1793872129.3974485,
+    "ast_hash": "93f6b23b9946d91eb11e627c5f1d4ff0",
+    "semantic_hash": "93f6b23b9946d91eb11e627c5f1d4ff0"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/PoseWorldLandmarkListAnnotationController.cs": {
+    "mtime": 1793833121.0886629,
+    "seen": 1793872129.397558,
+    "ast_hash": "1032e681c38aade78fbe4d5fc7137139",
+    "semantic_hash": "1032e681c38aade78fbe4d5fc7137139"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/RectangleAnnotation.cs": {
+    "mtime": 1793833121.0907483,
+    "seen": 1793872129.3976674,
+    "ast_hash": "35d17fe166b46746c8edb55c3c494bb9",
+    "semantic_hash": "35d17fe166b46746c8edb55c3c494bb9"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Annotation/RectangleListAnnotation.cs": {
+    "mtime": 1793833121.0937822,
+    "seen": 1793872129.397776,
+    "ast_hash": "9fc1757d20f33fe5538db187f9002b1c",
+    "semantic_hash": "9fc1757d20f33fe5538db187f9002b1c"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/AsyncGlContext.cs": {
+    "mtime": 1793833121.1832924,
+    "seen": 1793872129.397884,
+    "ast_hash": "fd45919a41cafc0b688fc2bf83e28f1d",
+    "semantic_hash": "fd45919a41cafc0b688fc2bf83e28f1d"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/CoordinateSystem/ImageCoordinate.cs": {
+    "mtime": 1793833121.1589532,
+    "seen": 1793872129.3980114,
+    "ast_hash": "d452b61cd1cccb14ed29b70acf6adb2e",
+    "semantic_hash": "d452b61cd1cccb14ed29b70acf6adb2e"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/CoordinateSystem/RealWorldCoordinate.cs": {
+    "mtime": 1793833121.1599698,
+    "seen": 1793872129.3981228,
+    "ast_hash": "10f637d0e2bf9eafd8f33417d82678c0",
+    "semantic_hash": "10f637d0e2bf9eafd8f33417d82678c0"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Experimental/ImageTransformationOptions.cs": {
+    "mtime": 1793833121.1658225,
+    "seen": 1793872129.3982308,
+    "ast_hash": "b1e1485a92bbcdaba31f8a3dc1b2acb9",
+    "semantic_hash": "b1e1485a92bbcdaba31f8a3dc1b2acb9"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Experimental/TextureFrame.cs": {
+    "mtime": 1793833121.1627984,
+    "seen": 1793872129.3983395,
+    "ast_hash": "67a7a098036cee870606ccd5e730968b",
+    "semantic_hash": "67a7a098036cee870606ccd5e730968b"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Experimental/TextureFramePool.cs": {
+    "mtime": 1793833121.1648164,
+    "seen": 1793872129.3984494,
+    "ast_hash": "bb2182634c80f283d1fc3c6fc946caae",
+    "semantic_hash": "bb2182634c80f283d1fc3c6fc946caae"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Extension/CalculatorGraphConfigExtension.cs": {
+    "mtime": 1793833121.170988,
+    "seen": 1793872129.398563,
+    "ast_hash": "a11038641db80f2821b584481c5a0888",
+    "semantic_hash": "a11038641db80f2821b584481c5a0888"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Extension/ImageFrameExtension.cs": {
+    "mtime": 1793833121.1729932,
+    "seen": 1793872129.3986742,
+    "ast_hash": "e3cf5b245f0a911bcffcaa6aa0b9a459",
+    "semantic_hash": "e3cf5b245f0a911bcffcaa6aa0b9a459"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/Extension/TextureFormatExtension.cs": {
+    "mtime": 1793833121.1688533,
+    "seen": 1793872129.3987908,
+    "ast_hash": "00e17e105dd4511b29a8351850df978f",
+    "semantic_hash": "00e17e105dd4511b29a8351850df978f"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/GpuManager.cs": {
+    "mtime": 1793833121.1858118,
+    "seen": 1793872129.398907,
+    "ast_hash": "f06a9bbc91fd64dff046eb9b3856dd8c",
+    "semantic_hash": "f06a9bbc91fd64dff046eb9b3856dd8c"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/OutputStream.cs": {
+    "mtime": 1793833121.1858118,
+    "seen": 1793872129.3990223,
+    "ast_hash": "5f9359de7ab4266b19952487f42a27a5",
+    "semantic_hash": "5f9359de7ab4266b19952487f42a27a5"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/ResourceManager.cs": {
+    "mtime": 1793833121.1909509,
+    "seen": 1793872129.3991435,
+    "ast_hash": "54d29a9e15e3d63a596bf5bce07f6d87",
+    "semantic_hash": "54d29a9e15e3d63a596bf5bce07f6d87"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/ResourceManager/AssetBundleResourceManager.cs": {
+    "mtime": 1793833121.1729932,
+    "seen": 1793872129.399304,
+    "ast_hash": "a0a6a8dadd0edf2805d15aa3432e28ee",
+    "semantic_hash": "a0a6a8dadd0edf2805d15aa3432e28ee"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/ResourceManager/LocalResourceManager.cs": {
+    "mtime": 1793833121.1782486,
+    "seen": 1793872129.3995154,
+    "ast_hash": "f5745494e7e75e0ef475a11d1ba541ea",
+    "semantic_hash": "f5745494e7e75e0ef475a11d1ba541ea"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/ResourceManager/StreamingAssetsResourceManager.cs": {
+    "mtime": 1793833121.1807857,
+    "seen": 1793872129.3996952,
+    "ast_hash": "bf6b4d2d482faaeef03e71c946f1e43c",
+    "semantic_hash": "bf6b4d2d482faaeef03e71c946f1e43c"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Unity/RotationAngle.cs": {
+    "mtime": 1793833121.1909509,
+    "seen": 1793872129.3998756,
+    "ast_hash": "5a0384cd7f39594db3f1ca2ecf82a337",
+    "semantic_hash": "5a0384cd7f39594db3f1ca2ecf82a337"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Util/GlobalInstanceTable.cs": {
+    "mtime": 1793833121.1997259,
+    "seen": 1793872129.4000535,
+    "ast_hash": "489b2137d3ac38b982a71c64bfcae474",
+    "semantic_hash": "489b2137d3ac38b982a71c64bfcae474"
+  },
+  "Packages/com.github.homuler.mediapipe/Runtime/Scripts/Util/ResourceUtil.cs": {
+    "mtime": 1793833121.2015183,
+    "seen": 1793872129.4002297,
+    "ast_hash": "800364cf0ec7093d2c5ca62b69ba2b4c",
+    "semantic_hash": "800364cf0ec7093d2c5ca62b69ba2b4c"
+  },
+  "Packages/com.github.homuler.mediapipe/package.json": {
+    "mtime": 1793833127.6349893,
+    "seen": 1793872129.4004612,
+    "ast_hash": "2cb4363b9aa65ff1a2e33b32ef6d6be5",
+    "semantic_hash": "2cb4363b9aa65ff1a2e33b32ef6d6be5"
+  },
+  "Packages/manifest.json": {
+    "mtime": 1793958628.9144466,
+    "seen": 1793959357.0191262,
+    "ast_hash": "53e0653d020121bd99d5b2bd1359db7f",
+    "semantic_hash": ""
+  },
+  "Packages/packages-lock.json": {
+    "mtime": 1793959087.9587245,
+    "seen": 1793959357.0191278,
+    "ast_hash": "2f98b8ef61a5dff8f2bb36333c44ab79",
+    "semantic_hash": ""
+  },
+  "ProjectSettings/SceneTemplateSettings.json": {
+    "mtime": 1793833831.870259,
+    "seen": 1793872129.4009407,
+    "ast_hash": "5e57bcc02e0f903daabf8ad35bc867c2",
+    "semantic_hash": "5e57bcc02e0f903daabf8ad35bc867c2",
+    "ast_empty": true
+  },
+  ".claude/CLAUDE.md": {
+    "mtime": 1793872113.4691818,
+    "seen": 1793889002.9627373,
+    "ast_hash": "9b31786b637be3c13978bec4c2330752",
+    "semantic_hash": ""
+  },
+  "CLAUDE.md": {
+    "mtime": 1793872113.4801588,
+    "seen": 1793889002.962741,
+    "ast_hash": "67d88e9d0760c3ba54c75dfd9551c1c5",
+    "semantic_hash": ""
+  },
+  "Packages/com.github.homuler.mediapipe/LICENSE.md": {
+    "mtime": 1793833121.24155,
+    "seen": 1793889002.9627433,
+    "ast_hash": "fe010e404742601ababac42a656beb1e",
+    "semantic_hash": ""
+  },
+  "Packages/com.github.homuler.mediapipe/Third Party Notices.md": {
+    "mtime": 1793833121.2759762,
+    "seen": 1793889002.962746,
+    "ast_hash": "5968be08b41f64aa51884993244029af",
+    "semantic_hash": ""
+  },
+  "ProjectSettings/ProjectVersion.txt": {
+    "mtime": 1793833029.11115,
+    "seen": 1793889002.9627478,
+    "ast_hash": "a7320c8a7cf7830ccd1277d1a6b4a23a",
+    "semantic_hash": ""
+  },
+  "README.md": {
+    "mtime": 1793960840.2692964,
+    "seen": 1793960947.5269916,
+    "ast_hash": "aec417154cad451980e985753ed7fab9",
+    "semantic_hash": ""
+  },
+  "Assets/HandHunt/Editor/ConverterCheck.cs": {
+    "mtime": 1793898292.8532095,
+    "seen": 1793898798.9078708,
+    "ast_hash": "edbdba7da2d8dbf418c0c948702d09df",
+    "semantic_hash": ""
+  },
+  "Assets/HandHunt/Scripts/Tracking/CpuAffinity.cs": {
+    "mtime": 1793897754.1093073,
+    "seen": 1793898798.9078918,
+    "ast_hash": "94a6f65bef2d85c8b2505ddc93a5d2c6",
+    "semantic_hash": ""
+  },
+  "Assets/HandHunt/Scripts/Tracking/NdkCamera.cs": {
+    "mtime": 1793898043.8549027,
+    "seen": 1793898798.9078999,
+    "ast_hash": "1a4d0155666c9bb337ec3c42d435de98",
+    "semantic_hash": ""
+  },
+  "Assets/HandHunt/Scripts/Tracking/YuvConverter.cs": {
+    "mtime": 1793897767.2113001,
+    "seen": 1793898798.9079046,
+    "ast_hash": "b7157548b2f4abe14b5a1adf6ee2cbc8",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/AssetCredits.cs": {
+    "mtime": 1767243393.0,
+    "seen": 1793959357.018454,
+    "ast_hash": "d3ab0c3992de1528e17676e53688889c",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/AudioAssetEditor.cs": {
+    "mtime": 1774196413.0,
+    "seen": 1793959357.0184565,
+    "ast_hash": "3e09f30c957cc676833cc3b2d9a68629",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/AudioEffectEditor/AudioEffectEditor.cs": {
+    "mtime": 1767243374.0,
+    "seen": 1793959357.0184586,
+    "ast_hash": "9e3b0e90c8d74232323998c22e846517",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/AudioEffectEditor/CustomExposedParametersPopupWindow.cs": {
+    "mtime": 1767243345.0,
+    "seen": 1793959357.0184598,
+    "ast_hash": "1eb43f58bd0da0729db9551aecb2cd04",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/AudioPreview/AudioSourcePreviewStrategy.cs": {
+    "mtime": 1767243355.0,
+    "seen": 1793959357.0184615,
+    "ast_hash": "b0bc5de7638bcd90d80d68be09f1818a",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/AudioPreview/DirectPlaybackPreviewStrategy.cs": {
+    "mtime": 1767243341.0,
+    "seen": 1793959357.0184627,
+    "ast_hash": "57c8213be64fc669dc67579962351d32",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/AudioPreview/EditorPreviewStrategy.cs": {
+    "mtime": 1767243321.0,
+    "seen": 1793959357.018464,
+    "ast_hash": "129853508092d3f8d039d5b5739ec447",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/AudioPreview/EditorVolumeTransporter.cs": {
+    "mtime": 1767243311.0,
+    "seen": 1793959357.0184653,
+    "ast_hash": "610f37c0398a7e0d16df38042e2c8d36",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/AudioPreview/EntityReplayRequest.cs": {
+    "mtime": 1767243308.0,
+    "seen": 1793959357.0184667,
+    "ast_hash": "ff4752addec3a52f7658f00f6bcb0473",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/AudioPreview/PreviewRequest.cs": {
+    "mtime": 1767243357.0,
+    "seen": 1793959357.0184681,
+    "ast_hash": "24f7318ed96045d41bee85278a18e58c",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/AudioPreview/ReplayRequest.cs": {
+    "mtime": 1767243319.0,
+    "seen": 1793959357.0184693,
+    "ast_hash": "17791223c1b42cc0930e32dd20966195",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/ClipEditor/ClipEditorWindow.cs": {
+    "mtime": 1774196459.0,
+    "seen": 1793959357.0184703,
+    "ast_hash": "4f079c020fe82992e25824696a82d976",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/ClipEditor/DrawClipPropertiesHelper.cs": {
+    "mtime": 1767243350.0,
+    "seen": 1793959357.0184717,
+    "ast_hash": "c9dd36724aef70ae968288bd82ce51ec",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/ClipEditor/PropertyClipboardData.cs": {
+    "mtime": 1767243347.0,
+    "seen": 1793959357.0184731,
+    "ast_hash": "f331c899d394855ed19d8e24d015a5e9",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/DevTools/AudioProxyModifierCodeGenerator.cs": {
+    "mtime": 1767243325.0,
+    "seen": 1793959357.0184743,
+    "ast_hash": "d85ebeb2ab8a97793d233f5835f313aa",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/DevTools/AutoBraces.cs": {
+    "mtime": 1767243304.0,
+    "seen": 1793959357.0184758,
+    "ast_hash": "15ed5e22c5f1ae76bc7747b825056518",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/DevTools/BroAudioReflection.cs": {
+    "mtime": 1767243344.0,
+    "seen": 1793959357.0184772,
+    "ast_hash": "266f271d1b5c57273f1370f96a096bfc",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/DevTools/BroProjectBuilder.cs": {
+    "mtime": 1767243407.0,
+    "seen": 1793959357.0184786,
+    "ast_hash": "67e2304e1ebf7ee46fed3b569a1429f6",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/DevTools/ClassReflectionHelper.cs": {
+    "mtime": 1767243332.0,
+    "seen": 1793959357.0184798,
+    "ast_hash": "a3aa13cf7c76068fdc5e4252720b97d6",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/DevTools/CodeWriter.cs": {
+    "mtime": 1767243313.0,
+    "seen": 1793959357.0184808,
+    "ast_hash": "d5ea1e9913cfb5b29a2c2e17e61034bc",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/DevTools/CustomParameterExposer.cs": {
+    "mtime": 1767243434.0,
+    "seen": 1793959357.0184827,
+    "ast_hash": "992646ac0274e821ef6fe6c86c4edd94",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/DevTools/DevToolsWindow.cs": {
+    "mtime": 1767243386.0,
+    "seen": 1793959357.0184839,
+    "ast_hash": "1c0d41beee762968e036a9779371b555",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/DevTools/ExposedParameterType.cs": {
+    "mtime": 1767243321.0,
+    "seen": 1793959357.018485,
+    "ast_hash": "8ff8ed22925101abd0e352db89f66a26",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/DevTools/PackageExporter.cs": {
+    "mtime": 1774196454.0,
+    "seen": 1793959357.0184863,
+    "ast_hash": "389f19cb53fbe310d983d451faeac6ab",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/DevTools/ProxyModifierCodeGenerator.cs": {
+    "mtime": 1774196507.0,
+    "seen": 1793959357.0184875,
+    "ast_hash": "b1e0865b1bbbf324dd76f221bdaa4e36",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/DevTools/SliderModelComparison.cs": {
+    "mtime": 1767243422.0,
+    "seen": 1793959357.0184891,
+    "ast_hash": "a4d31f2e932f5baf9ad0251932a194cc",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/DevTools/TildeFolderImporter.cs": {
+    "mtime": 1774196508.0,
+    "seen": 1793959357.0184903,
+    "ast_hash": "e1c0cadcc1b355bbd4bcd648635a957e",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/EditorSettings/BroAudioGUISetting.cs": {
+    "mtime": 1767243426.0,
+    "seen": 1793959357.018492,
+    "ast_hash": "0de9f8b033fd4b13cf3727fefff2491b",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/EditorSettings/BroInstruction.cs": {
+    "mtime": 1767243367.0,
+    "seen": 1793959357.0184932,
+    "ast_hash": "def6048aeb95c080ef62aaf4d50694ef",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/EditorSettings/BroInstructionHelper.cs": {
+    "mtime": 1767243356.0,
+    "seen": 1793959357.0184941,
+    "ast_hash": "f843a57cddc34cbbb3f9280b6de64d3d",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/EditorSettings/DrawedProperty.cs": {
+    "mtime": 1767243378.0,
+    "seen": 1793959357.0184956,
+    "ast_hash": "103e88b3dd195d4e2462c8696694c234",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/EditorSettings/EditorSetting.cs": {
+    "mtime": 1767243375.0,
+    "seen": 1793959357.0184968,
+    "ast_hash": "45a828e72851c772a67d796007e5b288",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/EditorSettings/IconConstant.cs": {
+    "mtime": 1767243345.0,
+    "seen": 1793959357.0184984,
+    "ast_hash": "a83fd9b26ba36a02f226d5b76f3b0737",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/EditorSettings/Instruction.cs": {
+    "mtime": 1767243358.0,
+    "seen": 1793959357.0184994,
+    "ast_hash": "05ce08b511be2654b37f612e96993b4e",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/EditorWindow/AssetNameEditorWindow.cs": {
+    "mtime": 1774196512.0,
+    "seen": 1793959357.0185008,
+    "ast_hash": "73152205ff60c83f670cb295a958caf1",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/EditorWindow/GUIShowcase.cs": {
+    "mtime": 1767243412.0,
+    "seen": 1793959357.018502,
+    "ast_hash": "ca30c61a6dd2d161f328ccfba3158925",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/EditorWindow/InfoEditorWindow.cs": {
+    "mtime": 1767243401.0,
+    "seen": 1793959357.0185037,
+    "ast_hash": "ebdd800a8b9ee1b025849993f331c79e",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/EditorWindow/LibraryManagerWindow.LibraryFactory.cs": {
+    "mtime": 1774196491.0,
+    "seen": 1793959357.0185049,
+    "ast_hash": "b0ce369ab7cd5f336f8cf3b8990c9576",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/EditorWindow/LibraryManagerWindow.cs": {
+    "mtime": 1774196490.0,
+    "seen": 1793959357.0185063,
+    "ast_hash": "691e3a57de6a5378419ba8ba603bbefe",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/EditorWindow/PreferencesEditorWindow.cs": {
+    "mtime": 1774196392.0,
+    "seen": 1793959357.0185075,
+    "ast_hash": "837920127998c7803a8696cade71ae1b",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/EditorWindow/ScriptingDefinesUtility.cs": {
+    "mtime": 1767243432.0,
+    "seen": 1793959357.0185084,
+    "ast_hash": "0a32e2dd8326ee85783f228661bed7d7",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/EditorWindow/SpatialSettingsEditorWindow.cs": {
+    "mtime": 1767243338.0,
+    "seen": 1793959357.0185099,
+    "ast_hash": "fdb202f7073a9b9d52cd78783f7a20bf",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/EntityPropertyDrawer/AudioEntityEditor.AdditionalProperties.cs": {
+    "mtime": 1774196475.0,
+    "seen": 1793959357.0185113,
+    "ast_hash": "33f6f4dc3cdb27e6c57d745b6ea11037",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/EntityPropertyDrawer/AudioEntityEditor.cs": {
+    "mtime": 1774196456.0,
+    "seen": 1793959357.0185127,
+    "ast_hash": "7629edc044fa45a86b4761b04b99d0e8",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/EntityPropertyDrawer/AudioEntityPropertyDrawer.AdditionalProperties.cs": {
+    "mtime": 1774196410.0,
+    "seen": 1793959357.018514,
+    "ast_hash": "9ed3bd795313caf9d043eca02c57c916",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/EntityPropertyDrawer/AudioEntityPropertyDrawer.cs": {
+    "mtime": 1774196382.0,
+    "seen": 1793959357.018515,
+    "ast_hash": "e8ffa05eb153c6353bd3b0672510df39",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/EntityPropertyDrawer/ReorderableClips.cs": {
+    "mtime": 1774196416.0,
+    "seen": 1793959357.0185165,
+    "ast_hash": "4a850e205102188263e1b51247a99361",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Enums/ReferenceType.cs": {
+    "mtime": 1767243416.0,
+    "seen": 1793959357.018518,
+    "ast_hash": "598d5f9e04f2e9684a6519ea36860035",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Enums/ValidationErrorCode.cs": {
+    "mtime": 1767243368.0,
+    "seen": 1793959357.0185194,
+    "ast_hash": "4ba53fb0e0b726a11d67d3b4673ad38d",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Enums/VolumeSliderOptions.cs": {
+    "mtime": 1767243363.0,
+    "seen": 1793959357.0185206,
+    "ast_hash": "7d645fd8260c9e285454b632d998e8b6",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Extension/AttributeDrawer/FrequencyAttributeDrawer.cs": {
+    "mtime": 1767243334.0,
+    "seen": 1793959357.0185218,
+    "ast_hash": "3ef42c21c2204b75db523b5fadc55270",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Extension/AttributeDrawer/PitchAttributeDrawer.cs": {
+    "mtime": 1767243368.0,
+    "seen": 1793959357.018523,
+    "ast_hash": "3144ff92ad25744a18dd8a46245c04f1",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Extension/AttributeDrawer/ReadOnlyAttributeDrawer.cs": {
+    "mtime": 1767243308.0,
+    "seen": 1793959357.0185242,
+    "ast_hash": "8633124657c7b7b5573455cae9375e91",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Extension/AttributeDrawer/ReadOnlyTextAreaAttributeDrawer.cs": {
+    "mtime": 1767243415.0,
+    "seen": 1793959357.0185254,
+    "ast_hash": "1c3af40a27d29635712be35556f18f3f",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Extension/AttributeDrawer/VolumeAttributeDrawer.cs": {
+    "mtime": 1767243375.0,
+    "seen": 1793959357.0185268,
+    "ast_hash": "466bbb68f29070d6f3aef4be275d8853",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Extension/AudioClipEditingHelper.cs": {
+    "mtime": 1767243310.0,
+    "seen": 1793959357.018528,
+    "ast_hash": "d27096602ea4c4a230e8c4741bf4e7a0",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Extension/EditorScriptingExtension.cs": {
+    "mtime": 1774196469.0,
+    "seen": 1793959357.0185292,
+    "ast_hash": "0c488c9152ad4a6b45a3e23d53c71ecf",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Extension/EditorScrollViewHelper.cs": {
+    "mtime": 1767243360.0,
+    "seen": 1793959357.0185306,
+    "ast_hash": "437418c16782b1f597884b30565cc00f",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Extension/EditorTemplate/MiEditor.cs": {
+    "mtime": 1774196515.0,
+    "seen": 1793959357.0185316,
+    "ast_hash": "721dbb8b9e4b9eaa60b812ea63fb0650",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Extension/EditorTemplate/MiEditorWindow.cs": {
+    "mtime": 1767243319.0,
+    "seen": 1793959357.0185332,
+    "ast_hash": "4ff724e7547a76e1596fce1ffe6b5ca1",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Extension/EditorTemplate/MiPropertyDrawer.cs": {
+    "mtime": 1767243346.0,
+    "seen": 1793959357.0185342,
+    "ast_hash": "30b15a4c3ad4f60951158009ff7cdf5a",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Extension/EditorTemplate/ReflectedClass.cs": {
+    "mtime": 1767243433.0,
+    "seen": 1793959357.0185354,
+    "ast_hash": "c5336087cc233671e27fcce04800f3f7",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Extension/EditorUpdateHelper.cs": {
+    "mtime": 1767243426.0,
+    "seen": 1793959357.0185368,
+    "ast_hash": "b9bd8bdcfe4174debf8e053a0827d4a3",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Extension/IEditorDrawLineCounter.cs": {
+    "mtime": 1767243408.0,
+    "seen": 1793959357.018538,
+    "ast_hash": "c549185d5d68ae1684aeaf044971241f",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Extension/ReflectionExtension.cs": {
+    "mtime": 1767243431.0,
+    "seen": 1793959357.018539,
+    "ast_hash": "0d18de3eb6f02b7f895fe6bc866c9933",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/IDEditor/IUniqueIDGenerator.cs": {
+    "mtime": 1774196466.0,
+    "seen": 1793959357.0185404,
+    "ast_hash": "9ed3bd795313caf9d043eca02c57c916",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/IDEditor/IdGenerator.cs": {
+    "mtime": 1774196427.0,
+    "seen": 1793959357.0185418,
+    "ast_hash": "9ed3bd795313caf9d043eca02c57c916",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/IDEditor/SoundIDAdvancedDropdown.cs": {
+    "mtime": 1774196489.0,
+    "seen": 1793959357.018543,
+    "ast_hash": "266f675ac581ae90e7f84544ae8b255e",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/IDEditor/SoundIDAdvancedDropdownItem.cs": {
+    "mtime": 1774196510.0,
+    "seen": 1793959357.0185442,
+    "ast_hash": "f732b224418bf1cdd0e303964c028646",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/IDEditor/SoundIDPropertyDrawer.cs": {
+    "mtime": 1774196379.0,
+    "seen": 1793959357.0185454,
+    "ast_hash": "c11589a4eca88a63857528e7ce205781",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/MonoComponentEditor/SoundSourceEditor.cs": {
+    "mtime": 1767243377.0,
+    "seen": 1793959357.0185463,
+    "ast_hash": "90edc431792c2950f544eb6c65b6fa6b",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/MonoComponentEditor/SoundVolumeEditor.cs": {
+    "mtime": 1767243322.0,
+    "seen": 1793959357.0185478,
+    "ast_hash": "27f0eff373b4e96a819ce08bac39b034",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/MonoComponentEditor/SpectrumAnalyzerEditor.cs": {
+    "mtime": 1767243321.0,
+    "seen": 1793959357.0185487,
+    "ast_hash": "d2a6cda75f9e0b325f84d2535d814013",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/PlaybackGroup/PlaybackGroupEditor.cs": {
+    "mtime": 1767243365.0,
+    "seen": 1793959357.01855,
+    "ast_hash": "ed7b5b32d21bc9890ff68c636e7013b7",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/PlaybackGroup/PlaybackRuleValueDrawer.cs": {
+    "mtime": 1767243394.0,
+    "seen": 1793959357.0185513,
+    "ast_hash": "4e70cb6ca8a7bcd7da41992d8a080084",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/SetupWizard/Pages/AddressableConversionPage.cs": {
+    "mtime": 1767243394.0,
+    "seen": 1793959357.0185523,
+    "ast_hash": "1de5dc2a6de33e7dd93b485fc0a01dd4",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/SetupWizard/Pages/AlwaysPlayAsBGMPage.cs": {
+    "mtime": 1767243405.0,
+    "seen": 1793959357.0185535,
+    "ast_hash": "c0843de52774f2dc71c7d2f6262e2c8b",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/SetupWizard/Pages/AudioFilterSlopePage.cs": {
+    "mtime": 1767243362.0,
+    "seen": 1793959357.018555,
+    "ast_hash": "5053c057d5c68f1c20f59610d0f43418",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/SetupWizard/Pages/AudioPlayerSettingsPage.cs": {
+    "mtime": 1767243407.0,
+    "seen": 1793959357.0185564,
+    "ast_hash": "a67a568387a37f2e34e2744a4928b24c",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/SetupWizard/Pages/ChainedPlayModePage.cs": {
+    "mtime": 1767243384.0,
+    "seen": 1793959357.0185578,
+    "ast_hash": "094afa51d84de1c2e4b29877cd7abef2",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/SetupWizard/Pages/CompletionPage.cs": {
+    "mtime": 1767243395.0,
+    "seen": 1793959357.0185587,
+    "ast_hash": "6da8fa2c1622bb9a07f5eeaea1655691",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/SetupWizard/Pages/DefaultPlaybackGroupPage.cs": {
+    "mtime": 1774196508.0,
+    "seen": 1793959357.0185602,
+    "ast_hash": "072d8066316b1f76356a59384baf36d4",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/SetupWizard/Pages/DisplayedPropertiesPage.cs": {
+    "mtime": 1767243429.0,
+    "seen": 1793959357.0185623,
+    "ast_hash": "3d7d88edab9b25ee218bacc0fe0136d5",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/SetupWizard/Pages/EasingPage.cs": {
+    "mtime": 1767243413.0,
+    "seen": 1793959357.018564,
+    "ast_hash": "18f08e7a5137204bd0305d58fcc7eee5",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/SetupWizard/Pages/GUICustomizationPage.cs": {
+    "mtime": 1767243315.0,
+    "seen": 1793959357.018566,
+    "ast_hash": "b47f059413eaf367f55eaeea56cbd71c",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/SetupWizard/Pages/OutputPathPage.cs": {
+    "mtime": 1767243336.0,
+    "seen": 1793959357.0185683,
+    "ast_hash": "d68bf083f63d5a78c531a5b00fd5cf0c",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/SetupWizard/Pages/SetupDepthPage.cs": {
+    "mtime": 1767243385.0,
+    "seen": 1793959357.01857,
+    "ast_hash": "ef931f19d00d69769ac1573f56e0e7d4",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/SetupWizard/Pages/UpdateModePage.cs": {
+    "mtime": 1767243377.0,
+    "seen": 1793959357.0185719,
+    "ast_hash": "12bf00807832da4e8d386eadb8875490",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/SetupWizard/SetupWizardWindow.cs": {
+    "mtime": 1767243407.0,
+    "seen": 1793959357.0185738,
+    "ast_hash": "73e29bad177b3b02f9d7e4aa0a79025d",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/SetupWizard/WizardPage.cs": {
+    "mtime": 1774196498.0,
+    "seen": 1793959357.018576,
+    "ast_hash": "b646bd649114b75a26b6c41b4c287bb4",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/ThirdParty/SavWav.cs": {
+    "mtime": 1767243402.0,
+    "seen": 1793959357.0185783,
+    "ast_hash": "04a3d9bb1134999a5650752c9fb851c8",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Transport/ITransport.cs": {
+    "mtime": 1767243328.0,
+    "seen": 1793959357.0185804,
+    "ast_hash": "4f2d0922931a55a3eb1f61f8e1acb7fd",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Transport/SerializedTransport.cs": {
+    "mtime": 1767243375.0,
+    "seen": 1793959357.0185826,
+    "ast_hash": "8fa555c8b0757926c45d5e1ef82a2ace",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Transport/Transport.cs": {
+    "mtime": 1767243353.0,
+    "seen": 1793959357.0185845,
+    "ast_hash": "29fa3facd3726a680ce9db871ed53ad4",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Transport/TransportType.cs": {
+    "mtime": 1767243396.0,
+    "seen": 1793959357.0185862,
+    "ast_hash": "4b6746a1f1bda250bee3757b505d286d",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Transport/TransportVectorPoints.cs": {
+    "mtime": 1767243346.0,
+    "seen": 1793959357.0185874,
+    "ast_hash": "ce0698e60f52f3166688b1e6042e3f77",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/UnityCalls/AssetPostprocessorEditor.cs": {
+    "mtime": 1774196434.0,
+    "seen": 1793959357.018589,
+    "ast_hash": "6e78e89e6b7bae96a6cddbc851ab0a93",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/UnityCalls/FileStructureUpgrader.cs": {
+    "mtime": 1774196382.0,
+    "seen": 1793959357.0185902,
+    "ast_hash": "1f24a3f9f69128f65e3efb1404d9355c",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/AssetFieldUsageFinder.cs": {
+    "mtime": 1774196512.0,
+    "seen": 1793959357.0185914,
+    "ast_hash": "9ed3bd795313caf9d043eca02c57c916",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/BroEditorUtility/BroEditorUtility.DataHandler.cs": {
+    "mtime": 1774196382.0,
+    "seen": 1793959357.0185928,
+    "ast_hash": "72ee80ea1b3867e69998894e785b34d0",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/BroEditorUtility/BroEditorUtility.Json.cs": {
+    "mtime": 1767243350.0,
+    "seen": 1793959357.018594,
+    "ast_hash": "66ada19aaf04812f74c89f70c3b8ef28",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/BroEditorUtility/BroEditorUtility.Path.cs": {
+    "mtime": 1767243404.0,
+    "seen": 1793959357.0185952,
+    "ast_hash": "e48aa040fd94278b07dcb52ac833e6ee",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/BroEditorUtility/BroEditorUtility.SerializedProperty.cs": {
+    "mtime": 1774196397.0,
+    "seen": 1793959357.018597,
+    "ast_hash": "289a134e2d79a63f3af9bb22396f372b",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/BroEditorUtility/BroEditorUtility.cs": {
+    "mtime": 1774196482.0,
+    "seen": 1793959357.0185978,
+    "ast_hash": "6cbd66d9043c8eafb8e77cd2b023ab3e",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/BroUpdater.cs": {
+    "mtime": 1774196388.0,
+    "seen": 1793959357.0185993,
+    "ast_hash": "d5cb854583e70525b820cd86d87725e1",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/BroUserDataGenerator.cs": {
+    "mtime": 1774196504.0,
+    "seen": 1793959357.0186005,
+    "ast_hash": "c6ac1d65aa91835ae68c56fba48837bc",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/BroVersion.cs": {
+    "mtime": 1774196507.0,
+    "seen": 1793959357.0186017,
+    "ast_hash": "a39d53a76ef5f62669e25fea3934cdea",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/EditPrefabAssetScope.cs": {
+    "mtime": 1767243328.0,
+    "seen": 1793959357.018603,
+    "ast_hash": "8ba3676c3642cfbcd06620b2463adf2d",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/EditorAudioPreviewer.cs": {
+    "mtime": 1767243311.0,
+    "seen": 1793959357.0186045,
+    "ast_hash": "7221b52aa16253d42d6417da58d93227",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/EditorFlashingHelper.cs": {
+    "mtime": 1767243365.0,
+    "seen": 1793959357.0186057,
+    "ast_hash": "5e496c06213c48000a78f7c6cde3ea22",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/EditorPlayAudioClip.cs": {
+    "mtime": 1767243374.0,
+    "seen": 1793959357.0186071,
+    "ast_hash": "2b8cac9f09f75fec07416d31996a2e68",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/FieldUsageFinder.cs": {
+    "mtime": 1767243362.0,
+    "seen": 1793959357.018608,
+    "ast_hash": "805e6b8744023d9e57b6f4c0c5594f95",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/GUIStyleHelper.cs": {
+    "mtime": 1767243420.0,
+    "seen": 1793959357.0186098,
+    "ast_hash": "b5537078b02e5a49042ece001b952ca3",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/GapDrawingHelper.cs": {
+    "mtime": 1767243421.0,
+    "seen": 1793959357.0186107,
+    "ast_hash": "2f0e2d86af40feb4eed580a7d2db8e55",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/ListElementNamePropertyDrawer.cs": {
+    "mtime": 1767243421.0,
+    "seen": 1793959357.0186124,
+    "ast_hash": "cbd179267b73f8909728370f7bcd1c9a",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/PlaybackIndicatorUpdater.cs": {
+    "mtime": 1774196460.0,
+    "seen": 1793959357.0186136,
+    "ast_hash": "6cfc986688c079938c2f44b8a8cea763",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/PreferencesDrawer.cs": {
+    "mtime": 1774196396.0,
+    "seen": 1793959357.0186148,
+    "ast_hash": "d1414d6df32d08f1f1aad1418ff57bd4",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/PreviewClip.cs": {
+    "mtime": 1767243428.0,
+    "seen": 1793959357.018616,
+    "ast_hash": "3302554e34c19d3d5081cac65e828cd1",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/PreviewStrategyType.cs": {
+    "mtime": 1767243331.0,
+    "seen": 1793959357.0186174,
+    "ast_hash": "5bd64745f2cfae2150376820391d0227",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/PropertyClipboard.cs": {
+    "mtime": 1767243332.0,
+    "seen": 1793959357.0186186,
+    "ast_hash": "136e58771681c7779542bb5a127b89eb",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/Section.cs": {
+    "mtime": 1767243344.0,
+    "seen": 1793959357.0186195,
+    "ast_hash": "b147189d57931f76b91dce91786e8ba5",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/SoundIDUpgrader.cs": {
+    "mtime": 1774196472.0,
+    "seen": 1793959357.0186207,
+    "ast_hash": "5a37c44f79a18aa46f684f4688636986",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Utility/WaveformRenderHelper.cs": {
+    "mtime": 1767243436.0,
+    "seen": 1793959357.018622,
+    "ast_hash": "947742731d455554d9922a6e635084a9",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/BroAudio.cs": {
+    "mtime": 1774196503.0,
+    "seen": 1793959357.018623,
+    "ast_hash": "ed91dc28268d57bf182fbd6ef3416dd5",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/BroAudioChainingMethod.cs": {
+    "mtime": 1767243343.0,
+    "seen": 1793959357.0186245,
+    "ast_hash": "a6525c5207181bae4e20bfb567a8d521",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/BroAudioData.cs": {
+    "mtime": 1774196488.0,
+    "seen": 1793959357.0186257,
+    "ast_hash": "8df1dac227c5d55f40e1a3c7ebb44183",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/DataStruct/AudioTypeIterableData.cs": {
+    "mtime": 1767243426.0,
+    "seen": 1793959357.0186272,
+    "ast_hash": "30b16e9752f6c4cd91923ca73bd98a5a",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/DataStruct/BroAudioClip.Addressables.cs": {
+    "mtime": 1774196449.0,
+    "seen": 1793959357.0186281,
+    "ast_hash": "cdf9504f5a76b84692eaa3005760f2f4",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/DataStruct/BroAudioClip.cs": {
+    "mtime": 1774196501.0,
+    "seen": 1793959357.0186293,
+    "ast_hash": "ccb313e7afb266220dc1f57d240e14e1",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/DataStruct/Core/AudioAsset.cs": {
+    "mtime": 1774196492.0,
+    "seen": 1793959357.0186305,
+    "ast_hash": "210b83498db6e932c778abf256e5707d",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/DataStruct/Core/AudioEntity.Addressables.cs": {
+    "mtime": 1774196496.0,
+    "seen": 1793959357.018632,
+    "ast_hash": "ebecc9a0b9ca2d04fce02e49ffdae11f",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/DataStruct/Core/AudioEntity.cs": {
+    "mtime": 1774196473.0,
+    "seen": 1793959357.018633,
+    "ast_hash": "c26cfd0fa4a5646ecf612536662ad2dd",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/DataStruct/Core/AudioEntity_LEGACY_DEPRECATED.cs": {
+    "mtime": 1774196515.0,
+    "seen": 1793959357.0186343,
+    "ast_hash": "863c2310fb36372523e1da58da34a203",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/DataStruct/Effect.cs": {
+    "mtime": 1767243396.0,
+    "seen": 1793959357.0186357,
+    "ast_hash": "fbd7152857898f234a175cbf451aca5c",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/DataStruct/Fading.cs": {
+    "mtime": 1767243389.0,
+    "seen": 1793959357.018637,
+    "ast_hash": "494a99bf25ac1446d540e6be7cc2f781",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/DataStruct/SoundID.cs": {
+    "mtime": 1774196413.0,
+    "seen": 1793959357.0186381,
+    "ast_hash": "68d53aac2682c8d7143fe81d7bf5879a",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/DataStruct/SpatialPropertyType.cs": {
+    "mtime": 1767243325.0,
+    "seen": 1793959357.0186396,
+    "ast_hash": "ccb9eab5b15df71ba08f987d229ea26b",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/DataStruct/SpatialSetting.cs": {
+    "mtime": 1767243351.0,
+    "seen": 1793959357.0186408,
+    "ast_hash": "cc05f4303a6bff7d944d51dd4fa47895",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/DataStruct/TempoTransition.cs": {
+    "mtime": 1767243409.0,
+    "seen": 1793959357.018642,
+    "ast_hash": "161d86c9a17a73089faa48a1c0a44d87",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Enums/AudioTrackType.cs": {
+    "mtime": 1767243435.0,
+    "seen": 1793959357.018643,
+    "ast_hash": "95a8f9b54c02bfad0ddc2a3881a7c69a",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Enums/BroAudioType.cs": {
+    "mtime": 1767243411.0,
+    "seen": 1793959357.0186443,
+    "ast_hash": "21b9fa1a606b18ad3a9cd29b1878f90c",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Enums/EffectType.cs": {
+    "mtime": 1767243334.0,
+    "seen": 1793959357.0186458,
+    "ast_hash": "9c1100d0b34c8bf40fef4a6a6ab00008",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Enums/FilterSlope.cs": {
+    "mtime": 1767243400.0,
+    "seen": 1793959357.018647,
+    "ast_hash": "d9de1c86b942f3444473842a7af00bbd",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Enums/LoopType.cs": {
+    "mtime": 1767243434.0,
+    "seen": 1793959357.0186481,
+    "ast_hash": "4902fc64e71314dbc8334456b3b84a2f",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Enums/MonoConversionMode.cs": {
+    "mtime": 1767243411.0,
+    "seen": 1793959357.0186493,
+    "ast_hash": "64f31a66409666a4fa668e4eb17dd5c7",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Enums/MulticlipsPlayMode.cs": {
+    "mtime": 1767243378.0,
+    "seen": 1793959357.0186505,
+    "ast_hash": "88169477d07698125c6e11bd21a3e96a",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Enums/PitchShiftingSetting.cs": {
+    "mtime": 1767243367.0,
+    "seen": 1793959357.018661,
+    "ast_hash": "57009c576f7a0fbb1a54c5bd68180bc7",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Enums/PlaybackStage.cs": {
+    "mtime": 1767243424.0,
+    "seen": 1793959357.0186622,
+    "ast_hash": "a14e06ca60f9b4471c9005a5027c434b",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Enums/RandomFlag.cs": {
+    "mtime": 1767243319.0,
+    "seen": 1793959357.0186634,
+    "ast_hash": "06e2e12c35ae51a968f5625fd5c48174",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Enums/SeamlessType.cs": {
+    "mtime": 1767243307.0,
+    "seen": 1793959357.0186646,
+    "ast_hash": "f59fc835335346897e1337c604573042",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Enums/SetEffectMode.cs": {
+    "mtime": 1767243336.0,
+    "seen": 1793959357.018666,
+    "ast_hash": "b633ba77122eba33a916d2a791dcf3e9",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Enums/SliderType.cs": {
+    "mtime": 1767243391.0,
+    "seen": 1793959357.0186675,
+    "ast_hash": "5bc551587fe97d1e02d60be1646ff675",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Enums/StopMode.cs": {
+    "mtime": 1767243413.0,
+    "seen": 1793959357.018669,
+    "ast_hash": "8f30120ba7749e8e0b4fd38312e61d84",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Enums/Transition.cs": {
+    "mtime": 1767243427.0,
+    "seen": 1793959357.01867,
+    "ast_hash": "9cfcd039822c206d9be25683cc282c31",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/AsyncTaskExtension.cs": {
+    "mtime": 1767243327.0,
+    "seen": 1793959357.018671,
+    "ast_hash": "eaf5a168faba4c8a15fe8029fb14cd94",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/Attributes/CustomDrawingMethod.cs": {
+    "mtime": 1767243379.0,
+    "seen": 1793959357.0186725,
+    "ast_hash": "a61b811599367b8015a5ed45ad68d059",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/Attributes/DerivativeProperty.cs": {
+    "mtime": 1767243356.0,
+    "seen": 1793959357.0186737,
+    "ast_hash": "5aaf5ed48cc7ceb2ad55f9fcd82a7047",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/Attributes/Frequency.cs": {
+    "mtime": 1767243365.0,
+    "seen": 1793959357.0186746,
+    "ast_hash": "b6ad95f579849e20e1af678be08fd71f",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/Attributes/Pitch.cs": {
+    "mtime": 1767243342.0,
+    "seen": 1793959357.018676,
+    "ast_hash": "04d5dc9f148eaa6c93f51b6a29dfc81e",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/Attributes/ReadOnly.cs": {
+    "mtime": 1767243340.0,
+    "seen": 1793959357.0186772,
+    "ast_hash": "e1e6e879500fd666e40cbbbddbde0251",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/Attributes/ReadOnlyTextArea.cs": {
+    "mtime": 1767243383.0,
+    "seen": 1793959357.0186782,
+    "ast_hash": "e44da003e7a1a7457770f9fe9e43bd24",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/Attributes/ValueButton.cs": {
+    "mtime": 1767243430.0,
+    "seen": 1793959357.0186796,
+    "ast_hash": "37973314598dde4a705b64472616a0b3",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/Attributes/Volume.cs": {
+    "mtime": 1767243322.0,
+    "seen": 1793959357.0186806,
+    "ast_hash": "4596d5b8beceb2ce8860f38220b976fd",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/AudioConstant.cs": {
+    "mtime": 1767243348.0,
+    "seen": 1793959357.0186815,
+    "ast_hash": "f177d0d4ae061639a1c90157264daf2c",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/AudioExtension.cs": {
+    "mtime": 1767243397.0,
+    "seen": 1793959357.018683,
+    "ast_hash": "cd3ce182115f8218d04d16387c88e6ff",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/AudioSourcePropertyPath.cs": {
+    "mtime": 1767243420.0,
+    "seen": 1793959357.0186841,
+    "ast_hash": "057b9ecd3d4bfa4e093403fa0113bdda",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/CoroutineExtension.cs": {
+    "mtime": 1767243416.0,
+    "seen": 1793959357.018685,
+    "ast_hash": "3e4a3626bdc45d17245776545361ea81",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/EaseExtension.cs": {
+    "mtime": 1767243424.0,
+    "seen": 1793959357.0186865,
+    "ast_hash": "a6327a9cc7132dad42015fb6258d1ce7",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/EventExtension.cs": {
+    "mtime": 1767243321.0,
+    "seen": 1793959357.0186877,
+    "ast_hash": "86c386a9c14cf862e77a606f98470036",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/FlagsExtension.cs": {
+    "mtime": 1767243382.0,
+    "seen": 1793959357.0186887,
+    "ast_hash": "ee934c191538a6fa13e3015d58fe2210",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/LoopExtension.cs": {
+    "mtime": 1767243393.0,
+    "seen": 1793959357.01869,
+    "ast_hash": "6dd5a70d07d96a3b5815df2e268125be",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/StringExtension.cs": {
+    "mtime": 1767243362.0,
+    "seen": 1793959357.018691,
+    "ast_hash": "5f9dc382cd29905bb297934779cc5ceb",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/TimeExtension.cs": {
+    "mtime": 1767243399.0,
+    "seen": 1793959357.0186923,
+    "ast_hash": "988bf3304e33eb66b30b98fe0ab469bc",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/Tools/CoroutineBehaviour.cs": {
+    "mtime": 1767243360.0,
+    "seen": 1793959357.0186934,
+    "ast_hash": "2d8cf583b0ef8c6761c10ac1aeef0bc0",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/Tools/EnumSeparator.cs": {
+    "mtime": 1767243334.0,
+    "seen": 1793959357.0186944,
+    "ast_hash": "c386980265bed1ddd6a76a8ef9551bc5",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/Tools/InstanceWrapper.cs": {
+    "mtime": 1767243344.0,
+    "seen": 1793959357.0186956,
+    "ast_hash": "488e48021b6b417550a3c31080deef77",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/Tools/ListElementName.cs": {
+    "mtime": 1767243355.0,
+    "seen": 1793959357.0186968,
+    "ast_hash": "24ba97ce7a1f84bc44da8b078666e79a",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Extension/Tools/ObjectPool.cs": {
+    "mtime": 1767243365.0,
+    "seen": 1793959357.0186977,
+    "ast_hash": "6caf8348b2193e1e4502ebc9c3bd88a9",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Interface/AudioPlayer/IAudioBus.cs": {
+    "mtime": 1767243333.0,
+    "seen": 1793959357.018699,
+    "ast_hash": "f32790447f743531c1c0011708a4db50",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Interface/AudioPlayer/IAudioPlayer.cs": {
+    "mtime": 1767243388.0,
+    "seen": 1793959357.0187001,
+    "ast_hash": "255948a139e8e9777a58aa9113bdb90b",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Interface/AudioPlayer/IAudioStoppable.cs": {
+    "mtime": 1767243387.0,
+    "seen": 1793959357.0187013,
+    "ast_hash": "eb80a165b53cfba6d9dc96dbd03ab810",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Interface/AudioPlayer/IEffectDecoratable.cs": {
+    "mtime": 1767243408.0,
+    "seen": 1793959357.0187025,
+    "ast_hash": "3fbc7806504de64da8c70d5213086442",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Interface/AudioPlayer/IMusicDecoratable.cs": {
+    "mtime": 1767243435.0,
+    "seen": 1793959357.0187037,
+    "ast_hash": "a1c81b1904e74292480d02dc5adee9f9",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Interface/AudioPlayer/IMusicPlayer.cs": {
+    "mtime": 1767243400.0,
+    "seen": 1793959357.018705,
+    "ast_hash": "cfc0d17c30e4028ef5032f4b12a5d2b2",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Interface/AudioPlayer/IPitchSettable.cs": {
+    "mtime": 1767243353.0,
+    "seen": 1793959357.0187058,
+    "ast_hash": "754d73ea4d3c4bb7c50f67c4ded1c029",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Interface/AudioPlayer/IPlayable.cs": {
+    "mtime": 1767243315.0,
+    "seen": 1793959357.018707,
+    "ast_hash": "a7459780c239a1219633989917656713",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Interface/AudioPlayer/IPlayerEffect.cs": {
+    "mtime": 1767243337.0,
+    "seen": 1793959357.0187082,
+    "ast_hash": "fee0a6e7e1671d0e80e13eacdf746b64",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Interface/AudioPlayer/ISchedulable.cs": {
+    "mtime": 1767243381.0,
+    "seen": 1793959357.0187094,
+    "ast_hash": "f5ea4e1ac0c25f38c6e4f819ae0015dd",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Interface/AudioPlayer/IVolumeSettable.cs": {
+    "mtime": 1767243323.0,
+    "seen": 1793959357.0187106,
+    "ast_hash": "2494e556467142db946244e9e12f90b0",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Interface/IAudioAsset.cs": {
+    "mtime": 1774196471.0,
+    "seen": 1793959357.0187118,
+    "ast_hash": "65e91d53ea8d7db67f6decd209787c66",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Interface/IAudioEffectModifier.cs": {
+    "mtime": 1767243407.0,
+    "seen": 1793959357.0187128,
+    "ast_hash": "92fdff3eebd4efc67fb5af451f3d518a",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Interface/IAudioEntity.cs": {
+    "mtime": 1774196378.0,
+    "seen": 1793959357.0187144,
+    "ast_hash": "d73350d7e357fb3774ecd5ae63faaa86",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Interface/IAudioMixerPool.cs": {
+    "mtime": 1767243380.0,
+    "seen": 1793959357.0187156,
+    "ast_hash": "9c64eff20907ee3fefd37f5bbfeca5ba",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Interface/IAudioTypeIterable.cs": {
+    "mtime": 1767243325.0,
+    "seen": 1793959357.0187166,
+    "ast_hash": "86cb21a6fc14c8778ba7bb53d4619307",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Interface/IAutoResetWaitable.cs": {
+    "mtime": 1767243353.0,
+    "seen": 1793959357.0187182,
+    "ast_hash": "284ee428057322c8cf4664cb09e7a6e2",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Interface/IEntityIdentity.cs": {
+    "mtime": 1767243323.0,
+    "seen": 1793959357.0187194,
+    "ast_hash": "7e2aa6f1bfb3f8fa020433f11013ba19",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Interface/IPlayableValidator.cs": {
+    "mtime": 1767243351.0,
+    "seen": 1793959357.0187206,
+    "ast_hash": "692b715a2e08cc35481b8a32c382e952",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Interface/IReadOnlyAudioEntity.cs": {
+    "mtime": 1774196514.0,
+    "seen": 1793959357.0187218,
+    "ast_hash": "d860bc68927389fb69a328230ddbc9af",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Interface/IRecyclable.cs": {
+    "mtime": 1767243425.0,
+    "seen": 1793959357.018723,
+    "ast_hash": "e3dda9be928c611689b1b86768ea6528",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/MonoComponent/SoundSource.API.cs": {
+    "mtime": 1767243362.0,
+    "seen": 1793959357.0187242,
+    "ast_hash": "71127927ea3ea381dbddabf9c95bb063",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/MonoComponent/SoundSource.cs": {
+    "mtime": 1767243333.0,
+    "seen": 1793959357.0187254,
+    "ast_hash": "6be7a65dd577bcbe13b072d86c1361a8",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/MonoComponent/SoundVolume.cs": {
+    "mtime": 1767243417.0,
+    "seen": 1793959357.0187263,
+    "ast_hash": "08781aa133fba40d89db4f25a59d36f6",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/MonoComponent/SpectrumAnalyzer.cs": {
+    "mtime": 1767243305.0,
+    "seen": 1793959357.0187278,
+    "ast_hash": "f88af0e89ed4ac5a499ce9f90957afbb",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AudioFilterReader.cs": {
+    "mtime": 1767243319.0,
+    "seen": 1793959357.0187287,
+    "ast_hash": "4a2dee5456e9dac0a2f74739f784c844",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AudioPlayer.Pitch.cs": {
+    "mtime": 1767243335.0,
+    "seen": 1793959357.01873,
+    "ast_hash": "d3df8f1070531de30b430d8be20532f2",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AudioPlayer.Playback.cs": {
+    "mtime": 1774196381.0,
+    "seen": 1793959357.018731,
+    "ast_hash": "ae57fc4b114e2bbfedd9819782d8240c",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AudioPlayer.Recycling.cs": {
+    "mtime": 1774196460.0,
+    "seen": 1793959357.0187323,
+    "ast_hash": "d05b2294d1bee74b2929c7f548b05778",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AudioPlayer.Scheduling.cs": {
+    "mtime": 1767243401.0,
+    "seen": 1793959357.0187333,
+    "ast_hash": "2852a17e0b2a1ca7622014c931619544",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AudioPlayer.Volume.cs": {
+    "mtime": 1767243320.0,
+    "seen": 1793959357.0187345,
+    "ast_hash": "a1aa2eb952ea59e61eb2973a90fe311e",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AudioPlayer.cs": {
+    "mtime": 1774196377.0,
+    "seen": 1793959357.0187356,
+    "ast_hash": "a3816a388976ac45474aeab795ec4c2f",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AudioPlayerDecorator.cs": {
+    "mtime": 1767243389.0,
+    "seen": 1793959357.0187366,
+    "ast_hash": "7414b4229cb7adc4821192e743619fd3",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AudioPlayerInstanceWrapper.cs": {
+    "mtime": 1767243326.0,
+    "seen": 1793959357.018738,
+    "ast_hash": "e5ce413021487a359b6afdde2a4583a7",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AudioTypePlaybackPreference.cs": {
+    "mtime": 1767243412.0,
+    "seen": 1793959357.0187392,
+    "ast_hash": "c3eecaf109936f9e56233037566d38af",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AutoGeneratedCode/AudioEffects/AudioChorusFilterProxy.cs": {
+    "mtime": 1767243391.0,
+    "seen": 1793959357.0187402,
+    "ast_hash": "c0f75865a293b065b8fa396a9664da22",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AutoGeneratedCode/AudioEffects/AudioDistortionFilterProxy.cs": {
+    "mtime": 1767243338.0,
+    "seen": 1793959357.0187416,
+    "ast_hash": "2bbebc27a83d16aa229e01004ae506c6",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AutoGeneratedCode/AudioEffects/AudioEchoFilterProxy.cs": {
+    "mtime": 1767243383.0,
+    "seen": 1793959357.0187428,
+    "ast_hash": "e091a228d5ff08d1631823716466a301",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AutoGeneratedCode/AudioEffects/AudioHighPassFilterProxy.cs": {
+    "mtime": 1767243313.0,
+    "seen": 1793959357.0187438,
+    "ast_hash": "d61b1cc8ef6feae23bc647bafda8f0e0",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AutoGeneratedCode/AudioEffects/AudioLowPassFilterProxy.cs": {
+    "mtime": 1767243382.0,
+    "seen": 1793959357.0187452,
+    "ast_hash": "a72131c8155c50c2f1283bb241c635b0",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AutoGeneratedCode/AudioEffects/AudioReverbFilterProxy.cs": {
+    "mtime": 1767243394.0,
+    "seen": 1793959357.0187461,
+    "ast_hash": "4e935a646f4e60eda55eaee6ceb38121",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AutoGeneratedCode/AudioEffects/IAudioChorusFilterProxy.cs": {
+    "mtime": 1767243343.0,
+    "seen": 1793959357.0187473,
+    "ast_hash": "a97ea9e3c937d10acd11f04ae0d86b77",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AutoGeneratedCode/AudioEffects/IAudioDistortionFilterProxy.cs": {
+    "mtime": 1767243416.0,
+    "seen": 1793959357.0187488,
+    "ast_hash": "f66544105ffb8d27d6c3fa275f6b62e2",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AutoGeneratedCode/AudioEffects/IAudioEchoFilterProxy.cs": {
+    "mtime": 1767243327.0,
+    "seen": 1793959357.0187497,
+    "ast_hash": "43c8a1401319b0535450d7443557c3a8",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AutoGeneratedCode/AudioEffects/IAudioHighPassFilterProxy.cs": {
+    "mtime": 1767243414.0,
+    "seen": 1793959357.018751,
+    "ast_hash": "684d2a40ffa61f1451bab72bd7eec7ef",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AutoGeneratedCode/AudioEffects/IAudioLowPassFilterProxy.cs": {
+    "mtime": 1767243361.0,
+    "seen": 1793959357.018752,
+    "ast_hash": "a9b6b256807a906f4d7e45716341a86b",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AutoGeneratedCode/AudioEffects/IAudioReverbFilterProxy.cs": {
+    "mtime": 1767243341.0,
+    "seen": 1793959357.0187535,
+    "ast_hash": "d0faa5233ef831eb4b647d5b59f6c274",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AutoGeneratedCode/AudioSourceProxy.Methods.cs": {
+    "mtime": 1767243358.0,
+    "seen": 1793959357.0187547,
+    "ast_hash": "bbc4d6cee7cc0dbfafbd32653f1d1998",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AutoGeneratedCode/AudioSourceProxy.cs": {
+    "mtime": 1767243336.0,
+    "seen": 1793959357.0187562,
+    "ast_hash": "332dfa277b01176410f3e464c57ddec5",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AutoGeneratedCode/EmptyAudioSourceProxy.cs": {
+    "mtime": 1767243358.0,
+    "seen": 1793959357.018757,
+    "ast_hash": "1a3b55e3d48039aacefd24680f8ab372",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/AutoGeneratedCode/IAudioSourceProxy.cs": {
+    "mtime": 1767243387.0,
+    "seen": 1793959357.0187583,
+    "ast_hash": "af1bc2568cb351dd2e9ef3eecbfcda77",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/DominatorPlayer.cs": {
+    "mtime": 1767243390.0,
+    "seen": 1793959357.0187597,
+    "ast_hash": "594157002fedc4f79919fa5f0c9f77f0",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/EmptyInstance.cs": {
+    "mtime": 1767243389.0,
+    "seen": 1793959357.0187612,
+    "ast_hash": "20830914cda3226db9416bc98a12dc11",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/FadeData.cs": {
+    "mtime": 1767243329.0,
+    "seen": 1793959357.0187626,
+    "ast_hash": "9bdd11ca3dfe6056f2cf219ba1536920",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/FaderModule.cs": {
+    "mtime": 1767243397.0,
+    "seen": 1793959357.0187635,
+    "ast_hash": "3e99b2731f635a4df5b3c8b4ca5c9e4a",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/MusicPlayer.cs": {
+    "mtime": 1767243345.0,
+    "seen": 1793959357.0187647,
+    "ast_hash": "675554888aeadb210c52bc23dfd77886",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/ObjectPool/AudioPlayerObjectPool.cs": {
+    "mtime": 1767243329.0,
+    "seen": 1793959357.018766,
+    "ast_hash": "daef2335e7884281bf680d828fe6fc89",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/ObjectPool/AudioTrackObjectPool.cs": {
+    "mtime": 1767243312.0,
+    "seen": 1793959357.018767,
+    "ast_hash": "f5f1e9518e334ce6c6511479e963dcba",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/PlaybackGroup/DefaultPlaybackGroup.cs": {
+    "mtime": 1774196429.0,
+    "seen": 1793959357.018768,
+    "ast_hash": "23e2b9f9b1474ac78174be6e1eb5eace",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/PlaybackGroup/DefaultRules/CombFilteringRule.cs": {
+    "mtime": 1767243392.0,
+    "seen": 1793959357.0187695,
+    "ast_hash": "ef483347c41951f4e44c2d39ac93c8b1",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/PlaybackGroup/DefaultRules/MaxPlayableCountRule.cs": {
+    "mtime": 1767243403.0,
+    "seen": 1793959357.0187707,
+    "ast_hash": "ae301daed2fb1fd88422bae1cf1711bf",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/PlaybackGroup/IRule.cs": {
+    "mtime": 1767243322.0,
+    "seen": 1793959357.0187716,
+    "ast_hash": "9ec3ce3f26640cd2f8ed6d5db8039806",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/PlaybackGroup/PlaybackGroup.cs": {
+    "mtime": 1767243417.0,
+    "seen": 1793959357.018773,
+    "ast_hash": "80f6b771bbe63f2c5a08794eef5e8187",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/PlaybackGroup/Rule.cs": {
+    "mtime": 1767243379.0,
+    "seen": 1793959357.018774,
+    "ast_hash": "b10cdb509d8c82fea1f6ee6427ff4e54",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Player/PlaybackPreference.cs": {
+    "mtime": 1767243401.0,
+    "seen": 1793959357.0187752,
+    "ast_hash": "621f5cba97614236a345a95252e1bcc3",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/RuntimeSetting.cs": {
+    "mtime": 1774196431.0,
+    "seen": 1793959357.018777,
+    "ast_hash": "67b4b656c1a5aace703ab07d61640a1c",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/SoundManager/EffectAutomationHelper.cs": {
+    "mtime": 1767243312.0,
+    "seen": 1793959357.0187778,
+    "ast_hash": "969cbc4d21001a326fd4d5d21483e732",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/SoundManager/SeamlessLoopHelper.cs": {
+    "mtime": 1767243342.0,
+    "seen": 1793959357.018779,
+    "ast_hash": "74819fa293d957ce1d00b1be4408f18c",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/SoundManager/SoundManager.Addressables.cs": {
+    "mtime": 1774196464.0,
+    "seen": 1793959357.0187805,
+    "ast_hash": "457a92013c8fd0280f0be4c7cfb97853",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/SoundManager/SoundManager.Editor.cs": {
+    "mtime": 1774196490.0,
+    "seen": 1793959357.0187814,
+    "ast_hash": "e8fe8a24572d7f777559824c5bff29c4",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/SoundManager/SoundManager.Misc.cs": {
+    "mtime": 1774196423.0,
+    "seen": 1793959357.0187826,
+    "ast_hash": "41def29f1775ae99de57e9c12d6ec321",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/SoundManager/SoundManager.Playback.cs": {
+    "mtime": 1774196482.0,
+    "seen": 1793959357.018784,
+    "ast_hash": "3f894fd35dcbec42dff21d9b5c386202",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/SoundManager/SoundManager.Setting.cs": {
+    "mtime": 1767243364.0,
+    "seen": 1793959357.018785,
+    "ast_hash": "4ac23bd6dd73184d33d390da7c27ac36",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/SoundManager/SoundManager.cs": {
+    "mtime": 1774196500.0,
+    "seen": 1793959357.0187862,
+    "ast_hash": "9d96508702b07db2b8e8f48ba3f8c6f7",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Utility/BroAdvice.cs": {
+    "mtime": 1767243396.0,
+    "seen": 1793959357.0187874,
+    "ast_hash": "08c54da2ea7bb0e50ae809f01b6b8406",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Utility/BroAudioException.cs": {
+    "mtime": 1767243336.0,
+    "seen": 1793959357.0187886,
+    "ast_hash": "f59842adcd744b47da7940481c4a4dd3",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Utility/BroName.cs": {
+    "mtime": 1774196414.0,
+    "seen": 1793959357.0187895,
+    "ast_hash": "f120db9ee8a37a91edd9f862e0148774",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Utility/ClipSelection/ChainedClipStrategy.cs": {
+    "mtime": 1774196476.0,
+    "seen": 1793959357.018791,
+    "ast_hash": "87bef1f3204ae51ed09e66488747f672",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Utility/ClipSelection/ClipSelectionContext.cs": {
+    "mtime": 1774196387.0,
+    "seen": 1793959357.0187922,
+    "ast_hash": "1eb791a3f1f775388303e5869cdbb614",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Utility/ClipSelection/ClipSelectionStrategyFactory.cs": {
+    "mtime": 1767243409.0,
+    "seen": 1793959357.018793,
+    "ast_hash": "ffe9d64276eae0cd634b47b67033d0ac",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Utility/ClipSelection/IClipSelectionStrategy.cs": {
+    "mtime": 1774196396.0,
+    "seen": 1793959357.0187945,
+    "ast_hash": "74e8544655548c6e5a1ce2c2b64bb4b2",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Utility/ClipSelection/LayeredClipStrategy.cs": {
+    "mtime": 1774196513.0,
+    "seen": 1793959357.0187957,
+    "ast_hash": "f625d51313b288a5fdb46bfe17f259c1",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Utility/ClipSelection/RandomClipStrategy.cs": {
+    "mtime": 1774196426.0,
+    "seen": 1793959357.0187967,
+    "ast_hash": "571c85641cd032adc365ab8eb11db3f4",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Utility/ClipSelection/SequenceClipStrategy.cs": {
+    "mtime": 1774196511.0,
+    "seen": 1793959357.018798,
+    "ast_hash": "585fabe6ae96bb78aa5a773a5460462b",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Utility/ClipSelection/ShuffleClipStrategy.cs": {
+    "mtime": 1774196452.0,
+    "seen": 1793959357.018799,
+    "ast_hash": "2cffeedcdda62a3e9dce42a1bf231056",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Utility/ClipSelection/SingleClipStrategy.cs": {
+    "mtime": 1774196470.0,
+    "seen": 1793959357.0188005,
+    "ast_hash": "cf65fea8f8adb0ddeb0cfa6b9c36b94f",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Utility/ClipSelection/VelocityClipStrategy.cs": {
+    "mtime": 1774196402.0,
+    "seen": 1793959357.0188017,
+    "ast_hash": "4323cecfb2956b332f0d8208f395cd83",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Utility/Utility.ClipPicking.cs": {
+    "mtime": 1774196405.0,
+    "seen": 1793959357.0188026,
+    "ast_hash": "9ed3bd795313caf9d043eca02c57c916",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Utility/Utility.Identity.cs": {
+    "mtime": 1774196439.0,
+    "seen": 1793959357.018804,
+    "ast_hash": "6e47266821b088c629c967a483305687",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Utility/Utility.Volume.cs": {
+    "mtime": 1767243317.0,
+    "seen": 1793959357.018805,
+    "ast_hash": "20305819da4c32c4ea5b3af4d4c7e1d5",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Runtime/Utility/Utility.cs": {
+    "mtime": 1774196409.0,
+    "seen": 1793959357.0188062,
+    "ast_hash": "74b35a01951b66864e6b9a71455182c2",
+    "semantic_hash": ""
+  },
+  "Assets/HandHunt/Editor/SpaceScoutSetup.cs": {
+    "mtime": 1793958795.9992716,
+    "seen": 1793959357.0188158,
+    "ast_hash": "dbab3172f4ff062678f341a76864d5f2",
+    "semantic_hash": ""
+  },
+  "Assets/HandHunt/Scripts/Game/SpaceScoutHost.cs": {
+    "mtime": 1793958759.3093944,
+    "seen": 1793959357.018825,
+    "ast_hash": "82b15d4c1863b27a38d2e9f95b85a28c",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Bullet.cs": {
+    "mtime": 1777030109.656309,
+    "seen": 1793959357.018843,
+    "ast_hash": "39f724c604454eb68641920e6a669349",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/ColorPalet.cs": {
+    "mtime": 1777030109.6611633,
+    "seen": 1793959357.0188441,
+    "ast_hash": "97f06a234ae927d52192a7c47109fde7",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Comet.cs": {
+    "mtime": 1777474336.0326245,
+    "seen": 1793959357.018845,
+    "ast_hash": "fb004cf8cf9be443dabc8bd9c64e54ef",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Difficulty.cs": {
+    "mtime": 1777030109.695773,
+    "seen": 1793959357.0188465,
+    "ast_hash": "606c23f759c7626b9106456b111f64b8",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/GroundCheck.cs": {
+    "mtime": 1777030109.7078435,
+    "seen": 1793959357.0188475,
+    "ast_hash": "f9f9f60049ade752532d5df45bfd2843",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Managers/GameManager.cs": {
+    "mtime": 1793958725.7796557,
+    "seen": 1793959357.0188487,
+    "ast_hash": "01c16522f2664fc14448d42200ad482d",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Managers/GameTimer.cs": {
+    "mtime": 1784033914.8654163,
+    "seen": 1793959357.0188498,
+    "ast_hash": "5b01c8b85aee3f2c9cf6b1d7087814f1",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Managers/Leaderboard.cs": {
+    "mtime": 1793958730.500811,
+    "seen": 1793959357.018851,
+    "ast_hash": "26c9b928ba1019898cba677de686340d",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Managers/PauseController.cs": {
+    "mtime": 1793958732.9313645,
+    "seen": 1793959357.0188522,
+    "ast_hash": "d42a73b40a554d5f047d811f2c9a1098",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Managers/SoundManager.cs": {
+    "mtime": 1793958735.898921,
+    "seen": 1793959357.0188534,
+    "ast_hash": "0ff46264c1988d400e41a9f7db77cd3e",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Managers/UIManagerGame.cs": {
+    "mtime": 1793958744.7185159,
+    "seen": 1793959357.0188546,
+    "ast_hash": "9483a167a562098fef49ef58f5db1f85",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Move/MoveBackground.cs": {
+    "mtime": 1777986701.6324923,
+    "seen": 1793959357.0188556,
+    "ast_hash": "8f064bf509f31c68245ef25642dfc006",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Move/MoveGround.cs": {
+    "mtime": 1777474336.0326245,
+    "seen": 1793959357.018857,
+    "ast_hash": "0433fa5c0b0c508b50c42a5ea97135fa",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Move/MoveObject.cs": {
+    "mtime": 1777987094.92341,
+    "seen": 1793959357.018858,
+    "ast_hash": "107d67eaff28b02d671f6c65a744739a",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Move/MoveParticle.cs": {
+    "mtime": 1777030109.741664,
+    "seen": 1793959357.0188591,
+    "ast_hash": "3a2705b163758b7f7d0ff2cba2eed1ee",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Move/MovePlanet.cs": {
+    "mtime": 1777986664.4250312,
+    "seen": 1793959357.0188606,
+    "ast_hash": "6adc5b27be61255db8d04711c5b503d9",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Move/MovePowerUp.cs": {
+    "mtime": 1777986655.5252721,
+    "seen": 1793959357.0188615,
+    "ast_hash": "4e69dca1a6497c4175b78be81ae746d8",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Move/MoveSparkle.cs": {
+    "mtime": 1777986951.3223524,
+    "seen": 1793959357.018863,
+    "ast_hash": "854564160351466cbefe3ce7fa368aed",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Move/MoveStar.cs": {
+    "mtime": 1777986595.3516667,
+    "seen": 1793959357.0188642,
+    "ast_hash": "379ab53baeb0f9f7ede97cdb3139fa80",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/PlayerAnimationControl.cs": {
+    "mtime": 1777030109.7527537,
+    "seen": 1793959357.0188653,
+    "ast_hash": "e9f5a52cea414cd69deeed0ea4618b79",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/PlayerPID.cs": {
+    "mtime": 1780048358.9943938,
+    "seen": 1793959357.0188668,
+    "ast_hash": "490699f13bdc622b1cccb708323c0339",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/SDK/SpaceCoupler.cs": {
+    "mtime": 1793958717.4637556,
+    "seen": 1793959357.0188677,
+    "ast_hash": "a930cbd060de6a7a14ae7bf507532202",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/SDK/SpaceSettings.cs": {
+    "mtime": 1793958710.1953702,
+    "seen": 1793959357.0188687,
+    "ast_hash": "9a0fa5eb96961b318ccc69fd98970435",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/ShieldBlinking.cs": {
+    "mtime": 1777030109.7903848,
+    "seen": 1793959357.0188704,
+    "ast_hash": "d03971a4dccf0357058f565dc2763eff",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Spawners/BackgroundManager.cs": {
+    "mtime": 1777987655.3977158,
+    "seen": 1793959357.0188715,
+    "ast_hash": "0aa9d6a446d42952d0130b43e7685836",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Spawners/EnemyManager.cs": {
+    "mtime": 1777987605.2721114,
+    "seen": 1793959357.0188725,
+    "ast_hash": "dd9dbf1e23e9129a9fa60f8019476a9c",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Spawners/PowerUpManager.cs": {
+    "mtime": 1777987573.27897,
+    "seen": 1793959357.018874,
+    "ast_hash": "e77433796d7190cf727a8e286653e29f",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Spawners/SparkleManager.cs": {
+    "mtime": 1777987491.151736,
+    "seen": 1793959357.0188751,
+    "ast_hash": "f698ef55c30b5926113946602ab32470",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Spawners/StarManager.cs": {
+    "mtime": 1777987526.8088608,
+    "seen": 1793959357.0188763,
+    "ast_hash": "4fe952de655e4354f76a45d98467a935",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Time/GlobalTime.cs": {
+    "mtime": 1777030109.9965436,
+    "seen": 1793959357.0188777,
+    "ast_hash": "cf0319552c2e865997e0cefcfc745785",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Time/TimeLayer.cs": {
+    "mtime": 1777030110.0005586,
+    "seen": 1793959357.0188787,
+    "ast_hash": "62d66dcffbcc1a9f651ec8b523873232",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Utils/Fps.cs": {
+    "mtime": 1777030110.0154703,
+    "seen": 1793959357.01888,
+    "ast_hash": "216deb4de82ffd4c13f07ec9e478c44b",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/Utils/TimeScaler.cs": {
+    "mtime": 1777030110.0253873,
+    "seen": 1793959357.018881,
+    "ast_hash": "d516eb41dd857989722eb68de246f400",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Scripts/shieldAnimation.cs": {
+    "mtime": 1777030109.7790565,
+    "seen": 1793959357.0188823,
+    "ast_hash": "1a916fe5814862c5c55e02f11287a54f",
+    "semantic_hash": ""
+  },
+  "Assets/TextMesh Pro/Sprites/EmojiOne.json": {
+    "mtime": 1480316792.0,
+    "seen": 1793959357.0188832,
+    "ast_hash": "53408097aa38738c15b17ca34e13882a",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Resources/BroAudioVersion.txt": {
+    "mtime": 1775568916.5796397,
+    "seen": 1793959357.0191324,
+    "ast_hash": "1f4e00506ff9fb5fe179f2ba1c60ff61",
+    "semantic_hash": ""
+  },
+  "Assets/TextMesh Pro/Fonts/LiberationSans - OFL.txt": {
+    "mtime": 1484138230.0,
+    "seen": 1793959357.0191338,
+    "ast_hash": "a4b00b7892bfb2fc9398e7f292af5b3d",
+    "semantic_hash": ""
+  },
+  "Assets/TextMesh Pro/Resources/LineBreaking Following Characters.txt": {
+    "mtime": 1461023488.0,
+    "seen": 1793959357.019135,
+    "ast_hash": "345c77ed32179f5f982dcf8e2b1d92af",
+    "semantic_hash": ""
+  },
+  "Assets/TextMesh Pro/Resources/LineBreaking Leading Characters.txt": {
+    "mtime": 1586240601.0,
+    "seen": 1793959357.0191364,
+    "ast_hash": "d52dd40acd32a62df3bc764b1e783ddf",
+    "semantic_hash": ""
+  },
+  "Assets/TextMesh Pro/Sprites/EmojiOne Attribution.txt": {
+    "mtime": 1521770680.0,
+    "seen": 1793959357.0191376,
+    "ast_hash": "759264906d349d566518f06e38d06772",
+    "semantic_hash": ""
+  },
+  "Assets/TextMesh Pro/Documentation/TextMesh Pro User Guide 2016.pdf": {
+    "mtime": 1487147783.0,
+    "seen": 1793959357.0191464,
+    "ast_hash": "d5e461fcd15d946196ba95d7af5f22f7",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Resources/Logo_Editor.png": {
+    "mtime": 1767243415.0,
+    "seen": 1793959357.0191479,
+    "ast_hash": "96a99aca1dfc61e4e6264d0d9e598d89",
+    "semantic_hash": ""
+  },
+  "Assets/BroAudio/Editor/Resources/Logo_Transparent.png": {
+    "mtime": 1767243386.0,
+    "seen": 1793959357.0191488,
+    "ast_hash": "87bbb613003fa1479dbae769f9f93490",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Sprites/New Piskel-1.png (2).png": {
+    "mtime": 1756307928.3454716,
+    "seen": 1793959357.01915,
+    "ast_hash": "fd8346161933b1ea00ddf79195512aa1",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Sprites/R.png": {
+    "mtime": 1756210174.706596,
+    "seen": 1793959357.0191514,
+    "ast_hash": "5c9f805d43fb08a24f3162b1610cccfa",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Sprites/White-Circle-PNG-Photo - Copy.png": {
+    "mtime": 1755773894.199314,
+    "seen": 1793959357.0191524,
+    "ast_hash": "ee404c9d42ec6d39de89e3aac5217c04",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Sprites/White-Circle-PNG-Photo.png": {
+    "mtime": 1755773399.255048,
+    "seen": 1793959357.0191536,
+    "ast_hash": "e1c4f76202d2b4bba6d7f226e058b821",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Sprites/pickup-star-sprite.png": {
+    "mtime": 1756812619.4945724,
+    "seen": 1793959357.0191548,
+    "ast_hash": "ee2560461b3b522a119a9c0cfca23a4a",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/space-rush-assets/TimerPng 1.png": {
+    "mtime": 1776177071.0,
+    "seen": 1793959357.019156,
+    "ast_hash": "2c2c55dcf80a77c2eef2416ed8737ddf",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/space-rush-assets/background.png": {
+    "mtime": 1756900713.232524,
+    "seen": 1793959357.019157,
+    "ast_hash": "aad550611e406e18e79a6bc65db07dc9",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/space-rush-assets/bg-ornament-01 1.png": {
+    "mtime": 1756902098.987116,
+    "seen": 1793959357.0191584,
+    "ast_hash": "47040dda94ccb0fabcb49e528fdbc81f",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/space-rush-assets/bg-ornament-02 1.png": {
+    "mtime": 1756902102.9227777,
+    "seen": 1793959357.0191596,
+    "ast_hash": "1280c065be598ad2267469ce7e6b8bbb",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/space-rush-assets/character-alien-half-profile/character-alien-half-profile-blink01.png": {
+    "mtime": 1756893836.00017,
+    "seen": 1793959357.0191605,
+    "ast_hash": "dfcf0632525685ad230b330265cf5fa6",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/space-rush-assets/character-alien-half-profile/character-alien-half-profile-closed.png": {
+    "mtime": 1756893836.0091212,
+    "seen": 1793959357.019162,
+    "ast_hash": "576a1528f6283d78981303a67eea62e1",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/space-rush-assets/character-alien-half-profile/character-alien-half-profile-sprite.png": {
+    "mtime": 1756893836.0141137,
+    "seen": 1793959357.019163,
+    "ast_hash": "7168882fd24b59d61243dab1dd4abf93",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/space-rush-assets/comet-emergency.png": {
+    "mtime": 1756986349.4252784,
+    "seen": 1793959357.019164,
+    "ast_hash": "249cdc56ff477e558c64c88cb1177084",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/space-rush-assets/comet-sprite.png": {
+    "mtime": 1756992189.0157406,
+    "seen": 1793959357.0191653,
+    "ast_hash": "9db3ee6a54861b4e5f7bec071efcbcac",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/space-rush-assets/count-heart.png": {
+    "mtime": 1756900713.2165878,
+    "seen": 1793959357.0191665,
+    "ast_hash": "20ff7cb53e4658375b3460545e374a73",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/space-rush-assets/count-stars.png": {
+    "mtime": 1756900713.2165878,
+    "seen": 1793959357.0191674,
+    "ast_hash": "d989a373be191a33d27981479e1ed7fe",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/space-rush-assets/pickup-shield-sprite.png": {
+    "mtime": 1756985193.7420857,
+    "seen": 1793959357.0191689,
+    "ast_hash": "fe8a16b506db49fdd00085b67e532430",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/space-rush-assets/planet-big.png": {
+    "mtime": 1756977012.259179,
+    "seen": 1793959357.0191698,
+    "ast_hash": "214ad43b32732d090ba0a7ba014f5803",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/space-rush-assets/planet-medium 1.png": {
+    "mtime": 1757504157.0245094,
+    "seen": 1793959357.019171,
+    "ast_hash": "c0bd471bc74b288fb5ae204cd14888d5",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/space-rush-assets/planet-small.png": {
+    "mtime": 1756977012.249656,
+    "seen": 1793959357.0191722,
+    "ast_hash": "726251d8f9206f0fd33baa5ad7b80d88",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/space-rush-assets/shield-glow-white.png": {
+    "mtime": 1756983086.9304557,
+    "seen": 1793959357.0191734,
+    "ast_hash": "a0e222c00d7aa84750954dcde3e6bb8c",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/space-rush-assets/space-rush-ui-&-gui/button-default.png": {
+    "mtime": 1756903185.0700073,
+    "seen": 1793959357.0191743,
+    "ast_hash": "7f6bcf1b04dd45e3bd4c5ac238bffa3d",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/space-rush-assets/space-rush-ui-&-gui/icon-loading-empty.png": {
+    "mtime": 1757493943.3682308,
+    "seen": 1793959357.0191758,
+    "ast_hash": "19867a93257c2e0f96ef23f6ac94d5e1",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/space-rush-assets/space-rush-ui-&-gui/icon-loading-full.png": {
+    "mtime": 1757493943.3713682,
+    "seen": 1793959357.0191767,
+    "ast_hash": "6063bee0f935a21d4f2b1ed7f96727ad",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/space-rush-assets/space-rush-ui-&-gui/icon-pause.png": {
+    "mtime": 1757493943.3753657,
+    "seen": 1793959357.019178,
+    "ast_hash": "4f393c09873eee59569e9317e25d2f24",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/space-rush-assets/space-rush-ui-&-gui/panel-pause-&-dialog.png": {
+    "mtime": 1756903185.1144724,
+    "seen": 1793959357.019179,
+    "ast_hash": "8d45d1d3c15257847f63346d57dd2145",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/space-rush-assets/texture-sparkle.png": {
+    "mtime": 1756909043.7062502,
+    "seen": 1793959357.01918,
+    "ast_hash": "8c35779d153f85e3b71acf7cf3b8ffb8",
+    "semantic_hash": ""
+  },
+  "Assets/TextMesh Pro/Sprites/EmojiOne.png": {
+    "mtime": 1586213332.0,
+    "seen": 1793959357.0191813,
+    "ast_hash": "abd61fb690e3df99b4cbd4f114afbd06",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Sounds/Space Scout/Alert.ogg": {
+    "mtime": 1769167477.4763186,
+    "seen": 1793959357.0191824,
+    "ast_hash": "b5253f74d8307e5122581b63d3eb62f0",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Sounds/Space Scout/Ambience.ogg": {
+    "mtime": 1769167477.518727,
+    "seen": 1793959357.0191836,
+    "ast_hash": "962f884211b3d5c758c0396591dd35b8",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Sounds/Space Scout/Collect 1.ogg": {
+    "mtime": 1769167477.523726,
+    "seen": 1793959357.0191848,
+    "ast_hash": "b62245755b60191a3ab4c8465c386a88",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Sounds/Space Scout/Collect 2.ogg": {
+    "mtime": 1769167477.5282404,
+    "seen": 1793959357.019186,
+    "ast_hash": "d3e47d05bb861c442a8d40e7d169af1f",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Sounds/Space Scout/Collect 3.ogg": {
+    "mtime": 1769167477.5367472,
+    "seen": 1793959357.0191872,
+    "ast_hash": "a41daff5b95c61077048ee29247e67d6",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Sounds/Space Scout/Collect 4.ogg": {
+    "mtime": 1769167477.543763,
+    "seen": 1793959357.0191882,
+    "ast_hash": "806f525c0a04cee4b144e59b9f4043f5",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Sounds/Space Scout/Collect 5.ogg": {
+    "mtime": 1769167477.5482843,
+    "seen": 1793959357.0191896,
+    "ast_hash": "7e9846123d71bef39abbd314a6c91e0b",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Sounds/Space Scout/Comet.ogg": {
+    "mtime": 1769167477.556288,
+    "seen": 1793959357.0191905,
+    "ast_hash": "ea7a2ac7d4625695b011d2cb87bb4f2c",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Sounds/Space Scout/Game Over.ogg": {
+    "mtime": 1769167477.5603237,
+    "seen": 1793959357.0191917,
+    "ast_hash": "f2e1da4fcc6a050de597109ba6c5a903",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Sounds/Space Scout/Hurt.ogg": {
+    "mtime": 1769167477.5643196,
+    "seen": 1793959357.019193,
+    "ast_hash": "6f1b9db38a5be54d09e45e11471c0273",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Sounds/Space Scout/Moving.ogg": {
+    "mtime": 1769167477.5773528,
+    "seen": 1793959357.0191941,
+    "ast_hash": "fcbacb47ed5709a017f5c4293198cad9",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Sounds/Space Scout/Planet Pop 1.ogg": {
+    "mtime": 1769167477.580872,
+    "seen": 1793959357.019195,
+    "ast_hash": "1da9c07f24a949bc9f804a3ed47f6aed",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Sounds/Space Scout/Planet Pop 2.ogg": {
+    "mtime": 1769167477.5873835,
+    "seen": 1793959357.0191965,
+    "ast_hash": "638cbcf5e71cd66d17e406fe398001d5",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Sounds/Space Scout/Planet Pop 3.ogg": {
+    "mtime": 1769167477.592386,
+    "seen": 1793959357.0191977,
+    "ast_hash": "6bd649dd861e090c34a34ebae027037d",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Sounds/Space Scout/Shield Linger.ogg": {
+    "mtime": 1769167477.5987453,
+    "seen": 1793959357.0191987,
+    "ast_hash": "e6eae234762ccae8a868d78da44cd3b0",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Sounds/Space Scout/Shield Off.ogg": {
+    "mtime": 1769167477.604745,
+    "seen": 1793959357.0192,
+    "ast_hash": "46ce22fe662caea4332ea195798c48ca",
+    "semantic_hash": ""
+  },
+  "Assets/SpaceScout/Sounds/Space Scout/Shield On.ogg": {
+    "mtime": 1769167477.6092646,
+    "seen": 1793959357.019201,
+    "ast_hash": "182f31471045c27ef6a3501f84bb31b3",
+    "semantic_hash": ""
+  },
+  "Tools/port_spacescout.py": {
+    "mtime": 1793959362.2869997,
+    "seen": 1793960947.526975,
+    "ast_hash": "4dca5e6c0e1c9568e4ec31a22261b326",
+    "semantic_hash": ""
+  }
+}

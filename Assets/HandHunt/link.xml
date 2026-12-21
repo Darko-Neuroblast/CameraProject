@@ -1,0 +1,5 @@
+<!-- Keep MediaPipe and Protobuf intact under IL2CPP code stripping: both use reflection and native callbacks. -->
+<linker>
+  <assembly fullname="Mediapipe.Runtime" preserve="all" />
+  <assembly fullname="Google.Protobuf" preserve="all" />
+</linker>
